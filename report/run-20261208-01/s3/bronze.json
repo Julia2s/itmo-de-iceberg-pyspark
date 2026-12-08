@@ -1,0 +1,15 @@
+{
+  "physical_lines": 229389,
+  "blank": 1,
+  "malformed": 1,
+  "headers": 0,
+  "valid": 229387,
+  "malformed_examples": [
+    {
+      "line": 47,
+      "field_count": 45
+    }
+  ],
+  "sha256": "fb6a23f662c0b458e7d45d723862df5406cc25366164f4bb8246aad1cd4e83ef",
+  "whole_csv_records": 229389
+}

@@ -1,0 +1,34 @@
+{
+  "run_id": "run-20261208-01",
+  "backend": "s3",
+  "as_of": "2026-12-08",
+  "finished_utc": "2026-12-08T09:20:44.395766+00:00",
+  "elapsed_seconds": 243.332829124,
+  "input_sha256": "fb6a23f662c0b458e7d45d723862df5406cc25366164f4bb8246aad1cd4e83ef",
+  "status": "passed",
+  "comparison": {
+    "gold_rows": 165879,
+    "oracle_mismatches": 0,
+    "hw3_frequency_mismatches": 0,
+    "hw3_salary_mismatches": 0,
+    "hw3_salary_checked": 685,
+    "new_medians": 2016,
+    "unchanged_medians": 754,
+    "still_suppressed": 163109,
+    "version_invariant_failures": 0,
+    "frequency_totals": {
+      "1": {
+        "spark": 28336,
+        "sum_binomial_per_vacancy": 28336
+      },
+      "2": {
+        "spark": 134651,
+        "sum_binomial_per_vacancy": 134651
+      },
+      "3": {
+        "spark": 506549,
+        "sum_binomial_per_vacancy": 506549
+      }
+    }
+  }
+}

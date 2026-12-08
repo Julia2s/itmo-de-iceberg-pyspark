@@ -1,0 +1,11 @@
+combo,vacancy_count,salary_count,median_salary
+docker;kubernetes;linux,804,200,239625.0
+devops;docker;kubernetes,585,167,250000.0
+ansible;docker;kubernetes,552,121,250000.0
+ansible;docker;linux,546,130,250000.0
+devops;docker;linux,542,172,200000.0
+ansible;kubernetes;linux,532,115,250000.0
+devops;kubernetes;linux,526,138,250000.0
+ci/cd;docker;kubernetes,435,109,250000.0
+bash;linux;python,414,85,220000.0
+docker;grafana;kubernetes,412,122,250000.0

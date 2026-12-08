@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "isolated_volume": true,
+  "counts": {
+    "bronze.vacancies": 229387,
+    "silver.devops_vacancies": 5158,
+    "gold.skill_salary": 165879
+  },
+  "gold_sha256": {
+    "hw3": "2b21b3abb6be60d9cf6f3c7b277fc4db348a2bf5d4c85bc6c86fb2b6dc6c364f",
+    "current": "f587b199aefa610208d9261c81ab825d47f11fbc19d4859f0269dba3dfd80147"
+  }
+}

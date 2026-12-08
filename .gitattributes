@@ -1,0 +1,4 @@
+* text=auto
+/reference/** -text
+/README.md text eol=lf
+/report/**/*.md text eol=lf

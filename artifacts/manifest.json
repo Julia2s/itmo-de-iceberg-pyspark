@@ -1,0 +1,14 @@
+{
+  "archive": "run-20261208-01-local-iceberg.tar.gz",
+  "bytes": 202823660,
+  "sha256": "1487d47694d360b888608ea20be67c18b2db6b7cf4482fbd9eeed93666bac7c6",
+  "restore_root": "/workspace",
+  "run_id": "run-20261208-01",
+  "contains": [
+    "SQLite catalog",
+    "Bronze",
+    "Silver",
+    "Gold",
+    "all snapshots and tag hw3"
+  ]
+}

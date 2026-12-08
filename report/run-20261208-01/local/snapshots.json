@@ -1,0 +1,337 @@
+{
+  "name": [
+    "gold",
+    "skill_salary"
+  ],
+  "location": "file:///workspace/data/run-20261208-01/local/warehouse/gold/skill_salary",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "id": 1,
+        "name": "stack_size",
+        "type": "int",
+        "required": true
+      },
+      {
+        "id": 2,
+        "name": "skills",
+        "type": {
+          "type": "list",
+          "element-id": 7,
+          "element": "string",
+          "element-required": false
+        },
+        "required": true
+      },
+      {
+        "id": 3,
+        "name": "vacancy_count",
+        "type": "long",
+        "required": true
+      },
+      {
+        "id": 4,
+        "name": "salary_count",
+        "type": "long",
+        "required": true
+      },
+      {
+        "id": 5,
+        "name": "median_salary",
+        "type": "double",
+        "required": false
+      },
+      {
+        "id": 6,
+        "name": "median_threshold",
+        "type": "int",
+        "required": true
+      }
+    ],
+    "schema-id": 0,
+    "identifier-field-ids": []
+  },
+  "partition_spec": {
+    "spec-id": 0,
+    "fields": []
+  },
+  "current_snapshot_id": 3168155915975850333,
+  "snapshots": [
+    {
+      "snapshot-id": 488555211301224822,
+      "sequence-number": 1,
+      "timestamp-ms": 1796721218711,
+      "manifest-list": "file:///workspace/data/run-20261208-01/local/warehouse/gold/skill_salary/metadata/snap-488555211301224822-0-e7c671e6-4e77-4488-97ff-48806cfc7826.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "798411",
+        "added-data-files": "1",
+        "added-records": "165879",
+        "median_threshold": "30",
+        "total-data-files": "1",
+        "total-delete-files": "0",
+        "total-records": "165879",
+        "total-files-size": "798411",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6315585652190447704,
+      "parent-snapshot-id": 488555211301224822,
+      "sequence-number": 2,
+      "timestamp-ms": 1796721222493,
+      "manifest-list": "file:///workspace/data/run-20261208-01/local/warehouse/gold/skill_salary/metadata/snap-6315585652190447704-0-f7668996-e3f8-477a-8341-3303342d5d7b.avro",
+      "summary": {
+        "operation": "delete",
+        "removed-files-size": "798411",
+        "deleted-data-files": "1",
+        "deleted-records": "165879",
+        "median_threshold": "10",
+        "total-data-files": "0",
+        "total-delete-files": "0",
+        "total-records": "0",
+        "total-files-size": "0",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 3168155915975850333,
+      "parent-snapshot-id": 6315585652190447704,
+      "sequence-number": 3,
+      "timestamp-ms": 1796721222856,
+      "manifest-list": "file:///workspace/data/run-20261208-01/local/warehouse/gold/skill_salary/metadata/snap-3168155915975850333-0-fba50cd5-c074-4814-ae0f-a7f5a551f223.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "802608",
+        "added-data-files": "1",
+        "added-records": "165879",
+        "median_threshold": "10",
+        "total-data-files": "1",
+        "total-delete-files": "0",
+        "total-records": "165879",
+        "total-files-size": "802608",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    }
+  ],
+  "refs": {
+    "main": {
+      "snapshot-id": 3168155915975850333,
+      "type": "branch"
+    },
+    "hw3": {
+      "snapshot-id": 488555211301224822,
+      "type": "tag"
+    }
+  },
+  "partitions": [
+    {
+      "record_count": 165879,
+      "file_count": 1,
+      "total_data_file_size_in_bytes": 802608,
+      "position_delete_record_count": 0,
+      "position_delete_file_count": 0,
+      "equality_delete_record_count": 0,
+      "equality_delete_file_count": 0,
+      "last_updated_at": "2026-12-08 09:13:42.856000",
+      "last_updated_snapshot_id": 3168155915975850333
+    }
+  ],
+  "files": [
+    {
+      "content": 0,
+      "file_path": "file:///workspace/data/run-20261208-01/local/warehouse/gold/skill_salary/data/00000-0-fba50cd5-c074-4814-ae0f-a7f5a551f223.parquet",
+      "file_format": "PARQUET",
+      "spec_id": 0,
+      "partition": {},
+      "record_count": 165879,
+      "file_size_in_bytes": 802608,
+      "column_sizes": [
+        [
+          1,
+          132
+        ],
+        [
+          7,
+          665515
+        ],
+        [
+          3,
+          79465
+        ],
+        [
+          4,
+          48567
+        ],
+        [
+          5,
+          6688
+        ],
+        [
+          6,
+          88
+        ]
+      ],
+      "value_counts": [
+        [
+          1,
+          165879
+        ],
+        [
+          7,
+          474381
+        ],
+        [
+          3,
+          165879
+        ],
+        [
+          4,
+          165879
+        ],
+        [
+          5,
+          165879
+        ],
+        [
+          6,
+          165879
+        ]
+      ],
+      "null_value_counts": [
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          163109
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "nan_value_counts": [],
+      "lower_bounds": [
+        [
+          1,
+          "b'\\x01\\x00\\x00\\x00'"
+        ],
+        [
+          3,
+          "b'\\x01\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          4,
+          "b'\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          5,
+          "b'\\x00\\x00\\x00\\x00\\x00j\\xf8@'"
+        ],
+        [
+          6,
+          "b'\\n\\x00\\x00\\x00'"
+        ]
+      ],
+      "upper_bounds": [
+        [
+          1,
+          "b'\\x03\\x00\\x00\\x00'"
+        ],
+        [
+          3,
+          "b'\\x8e\\x08\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          4,
+          "b'\\xde\\x01\\x00\\x00\\x00\\x00\\x00\\x00'"
+        ],
+        [
+          5,
+          "b'\\x00\\x00\\x00\\x00\\x00\\xf9\\x15A'"
+        ],
+        [
+          6,
+          "b'\\n\\x00\\x00\\x00'"
+        ]
+      ],
+      "key_metadata": null,
+      "split_offsets": [
+        4
+      ],
+      "equality_ids": null,
+      "sort_order_id": null,
+      "readable_metrics": {
+        "stack_size": {
+          "column_size": 132,
+          "value_count": 165879,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 1,
+          "upper_bound": 3
+        },
+        "skills": {
+          "column_size": null,
+          "value_count": null,
+          "null_value_count": null,
+          "nan_value_count": null,
+          "lower_bound": null,
+          "upper_bound": null
+        },
+        "vacancy_count": {
+          "column_size": 79465,
+          "value_count": 165879,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 1,
+          "upper_bound": 2190
+        },
+        "salary_count": {
+          "column_size": 48567,
+          "value_count": 165879,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 0,
+          "upper_bound": 478
+        },
+        "median_salary": {
+          "column_size": 6688,
+          "value_count": 165879,
+          "null_value_count": 163109,
+          "nan_value_count": null,
+          "lower_bound": 100000.0,
+          "upper_bound": 360000.0
+        },
+        "median_threshold": {
+          "column_size": 88,
+          "value_count": 165879,
+          "null_value_count": 0,
+          "nan_value_count": null,
+          "lower_bound": 10,
+          "upper_bound": 10
+        }
+      }
+    }
+  ]
+}

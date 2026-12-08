@@ -1,0 +1,2017 @@
+stack_size,combo,salary_count,median_30,median_10
+1,apache http server,14,,112500.0
+1,apache kafka,13,,300000.0
+1,atlassian jira,19,,200000.0
+1,azure,15,,250000.0
+1,c++,15,,145725.0
+1,centos,11,,175000.0
+1,cmake,18,,145725.0
+1,debian,22,,126150.0
+1,docker-compose,29,,220000.0
+1,go,12,,287500.0
+1,golang,17,,217500.0
+1,haproxy,19,,230000.0
+1,hyper-v,13,,155000.0
+1,java,21,,200000.0
+1,k8s,17,,340000.0
+1,kvm,15,,150075.0
+1,ms sql,22,,200000.0
+1,nexus,14,,300000.0
+1,openshift,17,,325000.0
+1,openstack,17,,200000.0
+1,oracle,10,,194950.0
+1,powershell,21,,230000.0
+1,proxmox,21,,180000.0
+1,sentry,11,,250000.0
+1,site reliability engineering,11,,230000.0
+1,sre,12,,350175.0
+1,tcp/ip,23,,200000.0
+1,teamcity,20,,250000.0
+1,ubuntu,14,,174000.0
+1,unix,26,,197500.0
+1,vmware,25,,169650.0
+1,vpn,13,,150000.0
+1,windows server,28,,230000.0
+1,yandex cloud,15,,200000.0
+1,автоматизация процессов,14,,230000.0
+1,администрирование серверов,10,,110000.0
+1,администрирование серверов windows,14,,127750.0
+1,базы данных,15,,200000.0
+1,деловая коммуникация,10,,318000.0
+1,информационные технологии,15,,100000.0
+1,мониторинг,15,,200000.0
+1,работа в команде,10,,130000.0
+1,работа с базами данных,18,,229400.0
+1,сетевые технологии,14,,230000.0
+1,субд,26,,200000.0
+1,удаленная работа,12,,227237.5
+2,ansible;atlassian jira,12,,155000.0
+2,ansible;aws,17,,250000.0
+2,ansible;clickhouse,22,,232500.0
+2,ansible;debian,11,,140000.0
+2,ansible;docker-compose,13,,275000.0
+2,ansible;elasticsearch,24,,250000.0
+2,ansible;gitlab ci,28,,300000.0
+2,ansible;go,11,,300000.0
+2,ansible;golang,14,,187500.0
+2,ansible;helm,23,,260000.0
+2,ansible;kafka,27,,250000.0
+2,ansible;mongodb,16,,255000.0
+2,ansible;nexus,12,,300000.0
+2,ansible;openstack,10,,200000.0
+2,ansible;php,15,,175000.0
+2,ansible;sql,18,,191350.0
+2,ansible;teamcity,12,,250000.0
+2,ansible;unix,11,,210000.0
+2,ansible;vmware,11,,217500.0
+2,ansible;автоматизация процессов,10,,287500.0
+2,ansible;администрирование,11,,112500.0
+2,ansible;английский язык,15,,185000.0
+2,ansible;субд,13,,185000.0
+2,apache http server;devops,10,,137500.0
+2,apache http server;nginx,14,,112500.0
+2,apache http server;администрирование серверов linux,11,,100000.0
+2,apache kafka;ci/cd,10,,295725.0
+2,apache kafka;linux,12,,300000.0
+2,atlassian jira;devops,16,,195000.0
+2,atlassian jira;docker,10,,250000.0
+2,atlassian jira;kubernetes,13,,200000.0
+2,atlassian jira;linux,12,,155000.0
+2,atlassian jira;postgresql,11,,190000.0
+2,atlassian jira;prometheus,10,,125000.0
+2,aws;bash,12,,201350.0
+2,aws;ci/cd,11,,250000.0
+2,aws;devops,15,,300000.0
+2,aws;docker,27,,250000.0
+2,aws;elk,10,,160000.0
+2,aws;git,11,,250000.0
+2,aws;gitlab,12,,253850.0
+2,aws;grafana,15,,250000.0
+2,aws;jenkins,10,,235000.0
+2,aws;kubernetes,28,,250000.0
+2,aws;linux,17,,250000.0
+2,aws;postgresql,12,,272500.0
+2,aws;prometheus,12,,235000.0
+2,aws;terraform,22,,285000.0
+2,azure;docker,11,,230000.0
+2,azure;kubernetes,13,,230000.0
+2,azure;linux,10,,230000.0
+2,azure;powershell,10,,230000.0
+2,azure;python,10,,230000.0
+2,bash;c++,12,,145725.0
+2,bash;clickhouse,11,,250000.0
+2,bash;cmake,17,,145725.0
+2,bash;docker-compose,12,,185000.0
+2,bash;elasticsearch,22,,250000.0
+2,bash;gitlab ci,22,,287500.0
+2,bash;helm,17,,250000.0
+2,bash;kafka,23,,250000.0
+2,bash;mongodb,20,,255000.0
+2,bash;mysql,23,,150000.0
+2,bash;nexus,10,,300000.0
+2,bash;php,15,,175000.0
+2,bash;rabbitmq,25,,250000.0
+2,bash;redis,22,,250000.0
+2,bash;sql,27,,195000.0
+2,bash;tcp/ip,11,,200000.0
+2,bash;teamcity,12,,250000.0
+2,bash;unix,10,,200000.0
+2,bash;автоматизация процессов,11,,230000.0
+2,bash;администрирование,10,,125000.0
+2,bash;мониторинг,10,,327250.0
+2,bash;субд,10,,316375.0
+2,c++;cmake,12,,145725.0
+2,c++;python,13,,145725.0
+2,ci/cd;clickhouse,10,,200000.0
+2,ci/cd;docker-compose,20,,247500.0
+2,ci/cd;elasticsearch,15,,200000.0
+2,ci/cd;gitlab ci,16,,300000.0
+2,ci/cd;helm,12,,325625.0
+2,ci/cd;kafka,21,,275000.0
+2,ci/cd;mongodb,17,,190000.0
+2,ci/cd;mysql,29,,200000.0
+2,ci/cd;php,13,,160000.0
+2,ci/cd;redis,19,,200000.0
+2,ci/cd;sql,16,,187900.0
+2,ci/cd;windows server,10,,287500.0
+2,ci/cd;субд,16,,270000.0
+2,ci/cd;удаленная работа,11,,254475.0
+2,clickhouse;devops,17,,200000.0
+2,clickhouse;docker,29,,200000.0
+2,clickhouse;elasticsearch,12,,250000.0
+2,clickhouse;grafana,17,,200000.0
+2,clickhouse;kubernetes,15,,250000.0
+2,clickhouse;linux,23,,215000.0
+2,clickhouse;nginx,14,,200000.0
+2,clickhouse;postgresql,22,,250000.0
+2,clickhouse;prometheus,15,,250000.0
+2,clickhouse;python,10,,300000.0
+2,clickhouse;rabbitmq,14,,225000.0
+2,clickhouse;redis,19,,250000.0
+2,cmake;python,18,,145725.0
+2,debian;docker,13,,140000.0
+2,debian;linux,19,,100000.0
+2,debian;nginx,12,,100000.0
+2,debian;postgresql,11,,130500.0
+2,debian;администрирование серверов linux,10,,100000.0
+2,devops;docker-compose,12,,300000.0
+2,devops;elasticsearch,17,,200000.0
+2,devops;gitlab ci,21,,300000.0
+2,devops;go,11,,300000.0
+2,devops;golang,11,,175000.0
+2,devops;helm,16,,224625.0
+2,devops;mongodb,12,,232500.0
+2,devops;ms sql,12,,225000.0
+2,devops;nexus,11,,300000.0
+2,devops;php,14,,187500.0
+2,devops;rabbitmq,24,,200000.0
+2,devops;redis,27,,200000.0
+2,devops;sre,12,,350175.0
+2,devops;unix,16,,200000.0
+2,devops;vmware,14,,162325.0
+2,devops;windows server,10,,275000.0
+2,devops;автоматизация процессов,13,,230000.0
+2,devops;администрирование,25,,153000.0
+2,devops;английский язык,23,,250000.0
+2,devops;базы данных,12,,244625.0
+2,devops;мониторинг,14,,225000.0
+2,devops;работа с базами данных,16,,229400.0
+2,devops;сетевые технологии,11,,250000.0
+2,devops;субд,18,,257500.0
+2,devops;удаленная работа,10,,302237.5
+2,docker;docker-compose,27,,275000.0
+2,docker;golang,11,,175000.0
+2,docker;haproxy,16,,230000.0
+2,docker;helm,28,,239625.0
+2,docker;java,12,,200000.0
+2,docker;k8s,10,,311375.0
+2,docker;mongodb,18,,252237.5
+2,docker;ms sql,14,,200000.0
+2,docker;openshift,12,,322500.0
+2,docker;openstack,13,,174000.0
+2,docker;php,25,,175000.0
+2,docker;powershell,15,,230000.0
+2,docker;proxmox,14,,200000.0
+2,docker;site reliability engineering,11,,230000.0
+2,docker;tcp/ip,16,,191350.0
+2,docker;teamcity,18,,250000.0
+2,docker;ubuntu,12,,174000.0
+2,docker;unix,19,,200000.0
+2,docker;vmware,18,,184825.0
+2,docker;windows server,19,,250000.0
+2,docker;автоматизация процессов,12,,252500.0
+2,docker;администрирование,17,,150000.0
+2,docker;английский язык,21,,250000.0
+2,docker;мониторинг,14,,225000.0
+2,docker;сетевые технологии,11,,250000.0
+2,docker;субд,17,,265000.0
+2,docker-compose;git,15,,180000.0
+2,docker-compose;gitlab,12,,247500.0
+2,docker-compose;grafana,10,,140000.0
+2,docker-compose;kubernetes,20,,300000.0
+2,docker-compose;linux,22,,183750.0
+2,docker-compose;nginx,15,,150000.0
+2,docker-compose;postgresql,15,,220000.0
+2,docker-compose;prometheus,15,,300000.0
+2,docker-compose;python,10,,200000.0
+2,elasticsearch;gitlab ci,11,,275000.0
+2,elasticsearch;jenkins,15,,250000.0
+2,elasticsearch;kubernetes,27,,250000.0
+2,elasticsearch;linux,27,,200000.0
+2,elasticsearch;mysql,10,,200000.0
+2,elasticsearch;nginx,12,,200000.0
+2,elasticsearch;postgresql,27,,250000.0
+2,elasticsearch;prometheus,25,,217500.0
+2,elasticsearch;rabbitmq,20,,250000.0
+2,elasticsearch;redis,25,,220000.0
+2,elasticsearch;terraform,12,,230000.0
+2,elk;haproxy,11,,230000.0
+2,elk;helm,11,,250000.0
+2,elk;jenkins,22,,230000.0
+2,elk;kafka,11,,304500.0
+2,elk;mongodb,10,,252237.5
+2,elk;mysql,16,,200000.0
+2,elk;rabbitmq,19,,250000.0
+2,elk;redis,17,,217500.0
+2,elk;администрирование серверов linux,23,,185000.0
+2,elk;субд,15,,240000.0
+2,git;gitlab ci,19,,300000.0
+2,git;helm,14,,244625.0
+2,git;kafka,18,,225000.0
+2,git;mongodb,11,,195750.0
+2,git;mysql,28,,150000.0
+2,git;php,10,,137500.0
+2,git;rabbitmq,18,,165400.0
+2,git;redis,12,,190000.0
+2,git;sql,28,,162500.0
+2,git;unix,14,,205000.0
+2,git;vmware,14,,169650.0
+2,git;администрирование,19,,150000.0
+2,git;английский язык,13,,153000.0
+2,git;базы данных,10,,196125.0
+2,gitlab;gitlab ci,18,,300000.0
+2,gitlab;helm,13,,220000.0
+2,gitlab;jenkins,25,,250000.0
+2,gitlab;mongodb,16,,222875.0
+2,gitlab;mysql,29,,200000.0
+2,gitlab;nexus,10,,300000.0
+2,gitlab;php,12,,175000.0
+2,gitlab;rabbitmq,17,,260000.0
+2,gitlab;redis,22,,250000.0
+2,gitlab;sql,16,,191350.0
+2,gitlab;субд,12,,278875.0
+2,gitlab ci;grafana,19,,275000.0
+2,gitlab ci;helm,13,,239250.0
+2,gitlab ci;linux,27,,250000.0
+2,gitlab ci;nginx,12,,300000.0
+2,gitlab ci;postgresql,21,,300000.0
+2,gitlab ci;prometheus,16,,257737.5
+2,gitlab ci;python,13,,300000.0
+2,gitlab ci;redis,13,,275000.0
+2,gitlab ci;terraform,13,,261000.0
+2,go;linux,11,,300000.0
+2,golang;grafana,10,,157500.0
+2,golang;linux,17,,217500.0
+2,golang;prometheus,10,,260000.0
+2,golang;python,13,,220000.0
+2,grafana;haproxy,12,,230000.0
+2,grafana;helm,29,,250000.0
+2,grafana;mongodb,15,,225000.0
+2,grafana;openshift,12,,350000.0
+2,grafana;php,18,,185375.0
+2,grafana;powershell,12,,230000.0
+2,grafana;sql,21,,250000.0
+2,grafana;tcp/ip,12,,200000.0
+2,grafana;teamcity,10,,250000.0
+2,grafana;ubuntu,10,,177000.0
+2,grafana;мониторинг,13,,250000.0
+2,haproxy;jenkins,11,,230000.0
+2,haproxy;kubernetes,13,,230000.0
+2,haproxy;linux,17,,230000.0
+2,haproxy;nginx,18,,230000.0
+2,haproxy;python,15,,230000.0
+2,haproxy;zabbix,10,,230000.0
+2,helm;linux,27,,250000.0
+2,helm;nginx,10,,230000.0
+2,helm;postgresql,15,,240000.0
+2,helm;prometheus,22,,216250.0
+2,helm;python,10,,218750.0
+2,helm;redis,11,,260000.0
+2,helm;terraform,15,,320000.0
+2,java;kubernetes,10,,200000.0
+2,java;linux,14,,250000.0
+2,jenkins;kafka,15,,250000.0
+2,jenkins;mysql,15,,195750.0
+2,jenkins;powershell,11,,230000.0
+2,jenkins;rabbitmq,12,,225000.0
+2,jenkins;redis,11,,220000.0
+2,jenkins;sql,16,,175000.0
+2,jenkins;teamcity,10,,250000.0
+2,jenkins;terraform,25,,210000.0
+2,jenkins;windows server,14,,230000.0
+2,jenkins;zabbix,26,,220000.0
+2,jenkins;администрирование серверов linux,10,,177500.0
+2,k8s;kubernetes,14,,340000.0
+2,kafka;nginx,17,,200000.0
+2,kafka;prometheus,26,,250000.0
+2,kafka;python,12,,242500.0
+2,kafka;rabbitmq,19,,250000.0
+2,kafka;redis,11,,250000.0
+2,kafka;terraform,19,,250000.0
+2,kafka;zabbix,13,,300000.0
+2,kafka;администрирование серверов linux,14,,250000.0
+2,kubernetes;mongodb,26,,252237.5
+2,kubernetes;openshift,16,,337500.0
+2,kubernetes;php,18,,195750.0
+2,kubernetes;powershell,10,,230000.0
+2,kubernetes;tcp/ip,11,,200000.0
+2,kubernetes;teamcity,16,,250000.0
+2,kubernetes;unix,13,,200000.0
+2,kubernetes;vmware,10,,159825.0
+2,kubernetes;windows server,14,,250000.0
+2,kubernetes;yandex cloud,10,,225000.0
+2,kubernetes;администрирование,10,,169650.0
+2,kubernetes;английский язык,24,,275000.0
+2,kubernetes;мониторинг,12,,277250.0
+2,kubernetes;субд,17,,185000.0
+2,linux;mongodb,20,,195750.0
+2,linux;ms sql,11,,200000.0
+2,linux;nexus,11,,300000.0
+2,linux;openshift,13,,304500.0
+2,linux;openstack,13,,174000.0
+2,linux;php,27,,175000.0
+2,linux;powershell,16,,230000.0
+2,linux;proxmox,12,,180000.0
+2,linux;tcp/ip,17,,150000.0
+2,linux;teamcity,15,,250000.0
+2,linux;unix,15,,210000.0
+2,linux;vmware,19,,155000.0
+2,linux;vpn,12,,150000.0
+2,linux;windows server,17,,230000.0
+2,linux;автоматизация процессов,13,,230000.0
+2,linux;администрирование,21,,153000.0
+2,linux;английский язык,26,,230000.0
+2,linux;базы данных,12,,244625.0
+2,linux;информационные технологии,10,,124875.0
+2,linux;мониторинг,14,,225000.0
+2,linux;работа с базами данных,10,,208800.0
+2,linux;сетевые технологии,12,,250000.0
+2,linux;субд,23,,200000.0
+2,linux;удаленная работа,10,,262500.0
+2,mongodb;mysql,14,,232500.0
+2,mongodb;nginx,17,,250000.0
+2,mongodb;postgresql,27,,215000.0
+2,mongodb;prometheus,10,,215000.0
+2,mongodb;python,13,,195750.0
+2,mongodb;rabbitmq,14,,260500.0
+2,ms sql;postgresql,19,,200000.0
+2,mysql;php,18,,187050.0
+2,mysql;python,26,,177075.0
+2,mysql;rabbitmq,19,,200000.0
+2,mysql;redis,22,,200000.0
+2,mysql;sql,16,,187900.0
+2,mysql;terraform,25,,195750.0
+2,mysql;zabbix,28,,200000.0
+2,mysql;администрирование серверов linux,25,,200000.0
+2,nexus;postgresql,10,,300000.0
+2,nginx;php,20,,150000.0
+2,nginx;site reliability engineering,11,,230000.0
+2,nginx;sql,22,,160000.0
+2,nginx;ubuntu,13,,174000.0
+2,nginx;unix,12,,200000.0
+2,nginx;vmware,10,,155000.0
+2,nginx;администрирование,11,,150000.0
+2,php;postgresql,12,,167500.0
+2,php;prometheus,12,,185375.0
+2,php;python,17,,195750.0
+2,php;sql,10,,162500.0
+2,php;terraform,13,,195750.0
+2,php;zabbix,10,,200000.0
+2,postgresql;vmware,13,,155000.0
+2,postgresql;yandex cloud,10,,200000.0
+2,postgresql;английский язык,14,,169000.0
+2,postgresql;работа с базами данных,13,,250000.0
+2,postgresql;субд,16,,155000.0
+2,powershell;python,12,,230000.0
+2,powershell;windows server,11,,230000.0
+2,prometheus;rabbitmq,25,,250000.0
+2,prometheus;redis,27,,250000.0
+2,prometheus;sql,15,,200000.0
+2,prometheus;teamcity,10,,250000.0
+2,prometheus;английский язык,12,,197500.0
+2,prometheus;мониторинг,11,,304500.0
+2,prometheus;субд,13,,275000.0
+2,python;rabbitmq,15,,180000.0
+2,python;redis,14,,200000.0
+2,python;sql,29,,182700.0
+2,python;tcp/ip,11,,200000.0
+2,python;windows server,11,,230000.0
+2,python;английский язык,11,,130500.0
+2,python;субд,19,,200000.0
+2,rabbitmq;terraform,14,,250000.0
+2,rabbitmq;администрирование серверов linux,14,,200000.0
+2,redis;terraform,16,,250000.0
+2,redis;zabbix,12,,210000.0
+2,redis;администрирование серверов linux,11,,200000.0
+2,sql;terraform,11,,300000.0
+2,sql;zabbix,15,,200000.0
+2,sql;администрирование серверов linux,15,,200000.0
+2,teamcity;terraform,10,,250000.0
+2,terraform;администрирование серверов linux,18,,250000.0
+2,terraform;английский язык,10,,278000.0
+2,unix;администрирование серверов linux,10,,210000.0
+2,zabbix;субд,14,,257500.0
+2,администрирование серверов linux;английский язык,14,,230000.0
+3,ansible;atlassian jira;devops,10,,125000.0
+3,ansible;atlassian jira;linux,10,,125000.0
+3,ansible;atlassian jira;prometheus,10,,125000.0
+3,ansible;aws;bash,10,,201350.0
+3,ansible;aws;docker,15,,250000.0
+3,ansible;aws;grafana,11,,250000.0
+3,ansible;aws;kubernetes,15,,250000.0
+3,ansible;aws;linux,12,,250000.0
+3,ansible;aws;prometheus,11,,220000.0
+3,ansible;aws;terraform,14,,235000.0
+3,ansible;bash;clickhouse,11,,250000.0
+3,ansible;bash;elasticsearch,14,,250000.0
+3,ansible;bash;elk,28,,255000.0
+3,ansible;bash;gitlab ci,15,,300000.0
+3,ansible;bash;helm,10,,250000.0
+3,ansible;bash;jenkins,29,,220000.0
+3,ansible;bash;kafka,17,,250000.0
+3,ansible;bash;mongodb,11,,265000.0
+3,ansible;bash;mysql,15,,195750.0
+3,ansible;bash;nexus,10,,300000.0
+3,ansible;bash;rabbitmq,15,,250000.0
+3,ansible;bash;redis,16,,250000.0
+3,ansible;bash;teamcity,11,,250000.0
+3,ansible;bash;zabbix,23,,200000.0
+3,ansible;bash;администрирование серверов linux,19,,220000.0
+3,ansible;ci/cd;docker-compose,10,,287500.0
+3,ansible;ci/cd;elasticsearch,10,,200000.0
+3,ansible;ci/cd;elk,24,,200000.0
+3,ansible;ci/cd;gitlab ci,11,,320000.0
+3,ansible;ci/cd;jenkins,17,,250000.0
+3,ansible;ci/cd;mysql,20,,200000.0
+3,ansible;ci/cd;php,11,,160000.0
+3,ansible;ci/cd;python,29,,265000.0
+3,ansible;ci/cd;rabbitmq,16,,200000.0
+3,ansible;ci/cd;redis,17,,200000.0
+3,ansible;ci/cd;zabbix,27,,200000.0
+3,ansible;ci/cd;администрирование серверов linux,20,,210000.0
+3,ansible;clickhouse;devops,11,,200000.0
+3,ansible;clickhouse;docker,21,,250000.0
+3,ansible;clickhouse;grafana,13,,215000.0
+3,ansible;clickhouse;kubernetes,11,,250000.0
+3,ansible;clickhouse;linux,20,,250000.0
+3,ansible;clickhouse;nginx,12,,200000.0
+3,ansible;clickhouse;postgresql,18,,250000.0
+3,ansible;clickhouse;prometheus,13,,250000.0
+3,ansible;clickhouse;rabbitmq,11,,250000.0
+3,ansible;clickhouse;redis,15,,250000.0
+3,ansible;debian;linux,10,,135250.0
+3,ansible;devops;elasticsearch,10,,200000.0
+3,ansible;devops;gitlab ci,13,,320000.0
+3,ansible;devops;go,10,,300000.0
+3,ansible;devops;golang,10,,157500.0
+3,ansible;devops;jenkins,15,,250000.0
+3,ansible;devops;kafka,11,,250000.0
+3,ansible;devops;mysql,21,,200000.0
+3,ansible;devops;nexus,11,,300000.0
+3,ansible;devops;rabbitmq,14,,200000.0
+3,ansible;devops;redis,14,,200000.0
+3,ansible;devops;sql,11,,175000.0
+3,ansible;devops;unix,10,,210000.0
+3,ansible;devops;автоматизация процессов,10,,287500.0
+3,ansible;devops;английский язык,12,,169000.0
+3,ansible;devops;субд,11,,200000.0
+3,ansible;docker;docker-compose,13,,275000.0
+3,ansible;docker;elasticsearch,20,,200000.0
+3,ansible;docker;gitlab ci,20,,255500.0
+3,ansible;docker;golang,11,,175000.0
+3,ansible;docker;helm,18,,255000.0
+3,ansible;docker;kafka,20,,250000.0
+3,ansible;docker;mongodb,14,,232500.0
+3,ansible;docker;php,10,,162500.0
+3,ansible;docker;rabbitmq,28,,250000.0
+3,ansible;docker;sql,18,,191350.0
+3,ansible;docker;teamcity,12,,250000.0
+3,ansible;docker;unix,11,,210000.0
+3,ansible;docker-compose;git,10,,300000.0
+3,ansible;docker-compose;linux,12,,287500.0
+3,ansible;elasticsearch;grafana,20,,250000.0
+3,ansible;elasticsearch;jenkins,12,,250000.0
+3,ansible;elasticsearch;kubernetes,15,,250000.0
+3,ansible;elasticsearch;linux,18,,225000.0
+3,ansible;elasticsearch;nginx,12,,200000.0
+3,ansible;elasticsearch;postgresql,18,,250000.0
+3,ansible;elasticsearch;prometheus,18,,250000.0
+3,ansible;elasticsearch;rabbitmq,13,,200000.0
+3,ansible;elasticsearch;redis,14,,200000.0
+3,ansible;elasticsearch;terraform,11,,250000.0
+3,ansible;elk;git,28,,192500.0
+3,ansible;elk;gitlab,29,,250000.0
+3,ansible;elk;jenkins,12,,190000.0
+3,ansible;elk;mysql,12,,177500.0
+3,ansible;elk;python,22,,225000.0
+3,ansible;elk;rabbitmq,14,,250000.0
+3,ansible;elk;redis,10,,233750.0
+3,ansible;elk;terraform,24,,250000.0
+3,ansible;elk;zabbix,22,,167500.0
+3,ansible;elk;администрирование серверов linux,17,,125000.0
+3,ansible;git;gitlab ci,15,,300000.0
+3,ansible;git;helm,11,,250000.0
+3,ansible;git;jenkins,13,,250000.0
+3,ansible;git;mysql,12,,135000.0
+3,ansible;git;redis,10,,208750.0
+3,ansible;git;sql,12,,159275.0
+3,ansible;git;terraform,28,,250000.0
+3,ansible;git;zabbix,27,,200000.0
+3,ansible;git;администрирование серверов linux,26,,192500.0
+3,ansible;git;английский язык,11,,130500.0
+3,ansible;gitlab;gitlab ci,14,,300000.0
+3,ansible;gitlab;jenkins,13,,350000.0
+3,ansible;gitlab;mysql,15,,200000.0
+3,ansible;gitlab;nexus,10,,300000.0
+3,ansible;gitlab;rabbitmq,11,,300000.0
+3,ansible;gitlab;redis,14,,267500.0
+3,ansible;gitlab;sql,10,,178850.0
+3,ansible;gitlab;terraform,28,,282500.0
+3,ansible;gitlab;zabbix,26,,207500.0
+3,ansible;gitlab;администрирование серверов linux,20,,250000.0
+3,ansible;gitlab ci;grafana,11,,275000.0
+3,ansible;gitlab ci;kubernetes,15,,300000.0
+3,ansible;gitlab ci;linux,19,,300000.0
+3,ansible;gitlab ci;postgresql,13,,300000.0
+3,ansible;gitlab ci;prometheus,11,,300000.0
+3,ansible;gitlab ci;python,11,,300000.0
+3,ansible;go;linux,10,,300000.0
+3,ansible;golang;linux,14,,187500.0
+3,ansible;golang;python,10,,300000.0
+3,ansible;grafana;helm,16,,262500.0
+3,ansible;grafana;jenkins,25,,200000.0
+3,ansible;grafana;kafka,17,,250000.0
+3,ansible;grafana;mongodb,10,,185000.0
+3,ansible;grafana;php,14,,175000.0
+3,ansible;grafana;rabbitmq,24,,250000.0
+3,ansible;grafana;redis,24,,216250.0
+3,ansible;grafana;sql,15,,265000.0
+3,ansible;grafana;zabbix,29,,200000.0
+3,ansible;grafana;администрирование серверов linux,25,,200000.0
+3,ansible;helm;kubernetes,22,,267500.0
+3,ansible;helm;linux,18,,250000.0
+3,ansible;helm;prometheus,15,,250000.0
+3,ansible;helm;terraform,11,,326250.0
+3,ansible;jenkins;kafka,11,,250000.0
+3,ansible;jenkins;mysql,11,,195750.0
+3,ansible;jenkins;nginx,18,,195750.0
+3,ansible;jenkins;postgresql,24,,250000.0
+3,ansible;jenkins;prometheus,24,,235000.0
+3,ansible;jenkins;python,18,,235000.0
+3,ansible;jenkins;terraform,21,,195750.0
+3,ansible;jenkins;zabbix,10,,162500.0
+3,ansible;kafka;kubernetes,19,,250000.0
+3,ansible;kafka;linux,18,,250000.0
+3,ansible;kafka;postgresql,19,,250000.0
+3,ansible;kafka;prometheus,17,,250000.0
+3,ansible;kafka;terraform,11,,250000.0
+3,ansible;kubernetes;mongodb,15,,250000.0
+3,ansible;kubernetes;mysql,24,,195750.0
+3,ansible;kubernetes;php,10,,195750.0
+3,ansible;kubernetes;rabbitmq,19,,275000.0
+3,ansible;kubernetes;redis,21,,250000.0
+3,ansible;kubernetes;sql,15,,265000.0
+3,ansible;kubernetes;английский язык,12,,157750.0
+3,ansible;kubernetes;субд,10,,162500.0
+3,ansible;linux;mongodb,12,,232500.0
+3,ansible;linux;nexus,10,,310000.0
+3,ansible;linux;php,14,,175000.0
+3,ansible;linux;rabbitmq,27,,250000.0
+3,ansible;linux;sql,14,,178850.0
+3,ansible;linux;автоматизация процессов,10,,287500.0
+3,ansible;linux;английский язык,13,,185000.0
+3,ansible;linux;субд,13,,185000.0
+3,ansible;mongodb;nginx,12,,202500.0
+3,ansible;mongodb;postgresql,11,,190000.0
+3,ansible;mysql;php,10,,195750.0
+3,ansible;mysql;postgresql,20,,195000.0
+3,ansible;mysql;prometheus,26,,187875.0
+3,ansible;mysql;python,14,,185375.0
+3,ansible;mysql;rabbitmq,12,,200000.0
+3,ansible;mysql;redis,16,,200000.0
+3,ansible;mysql;terraform,22,,195750.0
+3,ansible;mysql;zabbix,16,,190000.0
+3,ansible;mysql;администрирование серверов linux,14,,200000.0
+3,ansible;nginx;php,10,,185375.0
+3,ansible;nginx;rabbitmq,16,,200000.0
+3,ansible;nginx;redis,23,,215000.0
+3,ansible;nginx;terraform,26,,195750.0
+3,ansible;nginx;zabbix,23,,200000.0
+3,ansible;nginx;администрирование серверов linux,26,,205000.0
+3,ansible;php;prometheus,11,,195750.0
+3,ansible;php;terraform,12,,195750.0
+3,ansible;postgresql;rabbitmq,20,,250000.0
+3,ansible;postgresql;redis,26,,250000.0
+3,ansible;postgresql;zabbix,28,,167500.0
+3,ansible;postgresql;администрирование серверов linux,20,,250000.0
+3,ansible;postgresql;английский язык,11,,130500.0
+3,ansible;prometheus;rabbitmq,22,,250000.0
+3,ansible;prometheus;redis,21,,250000.0
+3,ansible;prometheus;sql,12,,232500.0
+3,ansible;prometheus;английский язык,12,,197500.0
+3,ansible;python;sql,11,,175000.0
+3,ansible;python;terraform,26,,235000.0
+3,ansible;python;zabbix,27,,175000.0
+3,ansible;python;администрирование серверов linux,20,,177325.0
+3,ansible;python;английский язык,10,,127750.0
+3,ansible;python;субд,11,,185000.0
+3,ansible;rabbitmq;redis,23,,250000.0
+3,ansible;rabbitmq;terraform,13,,250000.0
+3,ansible;redis;terraform,14,,250000.0
+3,ansible;terraform;zabbix,22,,267500.0
+3,ansible;terraform;администрирование серверов linux,14,,250000.0
+3,ansible;zabbix;администрирование серверов linux,17,,185000.0
+3,ansible;администрирование серверов linux;английский язык,11,,210000.0
+3,apache http server;devops;nginx,10,,137500.0
+3,apache http server;nginx;администрирование серверов linux,11,,100000.0
+3,atlassian jira;devops;kubernetes,10,,187500.0
+3,atlassian jira;devops;linux,10,,125000.0
+3,atlassian jira;devops;postgresql,11,,190000.0
+3,atlassian jira;kubernetes;linux,10,,192500.0
+3,atlassian jira;linux;prometheus,10,,125000.0
+3,aws;bash;docker,11,,182700.0
+3,aws;bash;kubernetes,10,,181350.0
+3,aws;bash;linux,10,,201350.0
+3,aws;ci/cd;kubernetes,10,,215000.0
+3,aws;devops;kubernetes,10,,287500.0
+3,aws;devops;terraform,11,,350000.0
+3,aws;docker;elk,10,,160000.0
+3,aws;docker;git,10,,250000.0
+3,aws;docker;grafana,12,,250000.0
+3,aws;docker;kubernetes,23,,250000.0
+3,aws;docker;linux,15,,250000.0
+3,aws;docker;prometheus,11,,250000.0
+3,aws;docker;terraform,14,,250000.0
+3,aws;elk;kubernetes,10,,160000.0
+3,aws;git;kubernetes,10,,250000.0
+3,aws;gitlab;kubernetes,10,,178850.0
+3,aws;grafana;kubernetes,13,,250000.0
+3,aws;grafana;linux,10,,250000.0
+3,aws;grafana;prometheus,11,,250000.0
+3,aws;grafana;terraform,11,,250000.0
+3,aws;kubernetes;linux,15,,250000.0
+3,aws;kubernetes;prometheus,11,,250000.0
+3,aws;kubernetes;terraform,16,,250000.0
+3,aws;linux;prometheus,10,,235000.0
+3,aws;linux;terraform,12,,250000.0
+3,aws;prometheus;terraform,10,,201350.0
+3,azure;docker;kubernetes,11,,230000.0
+3,azure;docker;linux,10,,230000.0
+3,azure;docker;powershell,10,,230000.0
+3,azure;docker;python,10,,230000.0
+3,azure;kubernetes;linux,10,,230000.0
+3,azure;kubernetes;powershell,10,,230000.0
+3,azure;kubernetes;python,10,,230000.0
+3,azure;linux;python,10,,230000.0
+3,bash;c++;cmake,12,,145725.0
+3,bash;c++;python,12,,145725.0
+3,bash;ci/cd;docker-compose,11,,220000.0
+3,bash;ci/cd;elk,17,,350000.0
+3,bash;ci/cd;jenkins,17,,265000.0
+3,bash;ci/cd;kafka,10,,235000.0
+3,bash;ci/cd;mongodb,10,,195750.0
+3,bash;ci/cd;prometheus,29,,250000.0
+3,bash;ci/cd;rabbitmq,10,,155000.0
+3,bash;ci/cd;terraform,13,,190000.0
+3,bash;ci/cd;zabbix,16,,331600.0
+3,bash;ci/cd;администрирование серверов linux,20,,184875.0
+3,bash;clickhouse;docker,10,,250000.0
+3,bash;clickhouse;kubernetes,10,,250000.0
+3,bash;clickhouse;linux,11,,250000.0
+3,bash;clickhouse;postgresql,10,,250000.0
+3,bash;clickhouse;prometheus,10,,250000.0
+3,bash;cmake;python,17,,145725.0
+3,bash;devops;elk,23,,350000.0
+3,bash;devops;gitlab ci,10,,300000.0
+3,bash;devops;jenkins,22,,205000.0
+3,bash;devops;kafka,12,,187500.0
+3,bash;devops;mysql,12,,175000.0
+3,bash;devops;rabbitmq,10,,152500.0
+3,bash;devops;sql,20,,195000.0
+3,bash;devops;terraform,21,,250000.0
+3,bash;devops;zabbix,25,,250000.0
+3,bash;devops;автоматизация процессов,11,,230000.0
+3,bash;devops;администрирование серверов linux,23,,200000.0
+3,bash;devops;мониторинг,10,,327250.0
+3,bash;docker;docker-compose,12,,185000.0
+3,bash;docker;elasticsearch,13,,200000.0
+3,bash;docker;elk,27,,250000.0
+3,bash;docker;gitlab ci,11,,300000.0
+3,bash;docker;helm,10,,235000.0
+3,bash;docker;jenkins,26,,205000.0
+3,bash;docker;kafka,20,,250000.0
+3,bash;docker;mysql,18,,150000.0
+3,bash;docker;php,11,,150000.0
+3,bash;docker;rabbitmq,19,,180000.0
+3,bash;docker;redis,17,,250000.0
+3,bash;docker;sql,21,,200000.0
+3,bash;docker;teamcity,12,,250000.0
+3,bash;docker;zabbix,29,,215000.0
+3,bash;docker;автоматизация процессов,10,,230000.0
+3,bash;docker;администрирование серверов linux,23,,175000.0
+3,bash;docker;мониторинг,10,,327250.0
+3,bash;docker-compose;linux,11,,220000.0
+3,bash;elasticsearch;grafana,18,,250000.0
+3,bash;elasticsearch;kubernetes,15,,250000.0
+3,bash;elasticsearch;linux,12,,250000.0
+3,bash;elasticsearch;postgresql,16,,250000.0
+3,bash;elasticsearch;prometheus,15,,217500.0
+3,bash;elasticsearch;rabbitmq,12,,250000.0
+3,bash;elasticsearch;redis,13,,250000.0
+3,bash;elasticsearch;terraform,10,,230000.0
+3,bash;elk;git,16,,225000.0
+3,bash;elk;gitlab,21,,304500.0
+3,bash;elk;grafana,23,,265000.0
+3,bash;elk;jenkins,10,,290000.0
+3,bash;elk;kubernetes,23,,260000.0
+3,bash;elk;linux,28,,289750.0
+3,bash;elk;nginx,21,,275000.0
+3,bash;elk;postgresql,12,,235000.0
+3,bash;elk;prometheus,24,,250000.0
+3,bash;elk;python,23,,304500.0
+3,bash;elk;terraform,15,,220000.0
+3,bash;elk;zabbix,19,,250000.0
+3,bash;git;gitlab,28,,197875.0
+3,bash;git;gitlab ci,10,,300000.0
+3,bash;git;grafana,22,,151500.0
+3,bash;git;jenkins,16,,250000.0
+3,bash;git;kafka,10,,155000.0
+3,bash;git;mysql,12,,142500.0
+3,bash;git;prometheus,26,,195000.0
+3,bash;git;rabbitmq,11,,150000.0
+3,bash;git;sql,11,,143550.0
+3,bash;git;terraform,16,,186350.0
+3,bash;git;zabbix,11,,170000.0
+3,bash;git;администрирование серверов linux,16,,155000.0
+3,bash;gitlab;gitlab ci,14,,300000.0
+3,bash;gitlab;grafana,25,,239250.0
+3,bash;gitlab;jenkins,15,,239250.0
+3,bash;gitlab;mongodb,11,,195750.0
+3,bash;gitlab;nexus,10,,300000.0
+3,bash;gitlab;nginx,29,,250000.0
+3,bash;gitlab;terraform,17,,182700.0
+3,bash;gitlab;zabbix,17,,250000.0
+3,bash;gitlab;администрирование серверов linux,18,,195750.0
+3,bash;gitlab ci;grafana,11,,275000.0
+3,bash;gitlab ci;kubernetes,17,,275000.0
+3,bash;gitlab ci;linux,13,,300000.0
+3,bash;gitlab ci;postgresql,15,,300000.0
+3,bash;gitlab ci;python,11,,300000.0
+3,bash;grafana;helm,13,,250000.0
+3,bash;grafana;jenkins,21,,210000.0
+3,bash;grafana;kafka,16,,250000.0
+3,bash;grafana;mysql,14,,162500.0
+3,bash;grafana;nginx,27,,195750.0
+3,bash;grafana;rabbitmq,17,,250000.0
+3,bash;grafana;redis,14,,250000.0
+3,bash;grafana;zabbix,21,,250000.0
+3,bash;grafana;администрирование серверов linux,11,,174000.0
+3,bash;grafana;мониторинг,10,,327250.0
+3,bash;helm;kubernetes,16,,250000.0
+3,bash;helm;linux,10,,250000.0
+3,bash;helm;prometheus,10,,218750.0
+3,bash;jenkins;kafka,11,,250000.0
+3,bash;jenkins;kubernetes,24,,215000.0
+3,bash;jenkins;nginx,18,,195750.0
+3,bash;jenkins;postgresql,21,,239250.0
+3,bash;jenkins;prometheus,22,,215000.0
+3,bash;jenkins;python,25,,220000.0
+3,bash;jenkins;terraform,19,,195750.0
+3,bash;kafka;kubernetes,15,,250000.0
+3,bash;kafka;linux,19,,250000.0
+3,bash;kafka;nginx,11,,155000.0
+3,bash;kafka;postgresql,15,,250000.0
+3,bash;kafka;prometheus,16,,250000.0
+3,bash;kafka;python,10,,200000.0
+3,bash;kafka;rabbitmq,13,,250000.0
+3,bash;kafka;terraform,11,,250000.0
+3,bash;kubernetes;mongodb,14,,270000.0
+3,bash;kubernetes;mysql,18,,162500.0
+3,bash;kubernetes;php,10,,195750.0
+3,bash;kubernetes;rabbitmq,19,,250000.0
+3,bash;kubernetes;redis,22,,250000.0
+3,bash;kubernetes;sql,14,,163125.0
+3,bash;kubernetes;zabbix,25,,220000.0
+3,bash;kubernetes;администрирование серверов linux,11,,250000.0
+3,bash;linux;mongodb,14,,195750.0
+3,bash;linux;mysql,19,,150000.0
+3,bash;linux;php,12,,162500.0
+3,bash;linux;rabbitmq,19,,180000.0
+3,bash;linux;redis,17,,250000.0
+3,bash;linux;sql,22,,166350.0
+3,bash;linux;zabbix,29,,220000.0
+3,bash;linux;автоматизация процессов,10,,230000.0
+3,bash;linux;администрирование серверов linux,27,,195750.0
+3,bash;linux;мониторинг,10,,327250.0
+3,bash;linux;субд,10,,316375.0
+3,bash;mongodb;postgresql,15,,195750.0
+3,bash;mongodb;python,13,,195750.0
+3,bash;mysql;nginx,19,,150000.0
+3,bash;mysql;php,10,,162500.0
+3,bash;mysql;postgresql,13,,135000.0
+3,bash;mysql;prometheus,15,,175000.0
+3,bash;mysql;python,14,,162500.0
+3,bash;mysql;terraform,14,,195750.0
+3,bash;nginx;php,12,,150000.0
+3,bash;nginx;prometheus,29,,200000.0
+3,bash;nginx;rabbitmq,13,,155000.0
+3,bash;nginx;redis,10,,267500.0
+3,bash;nginx;sql,12,,135900.0
+3,bash;nginx;terraform,17,,195750.0
+3,bash;nginx;zabbix,17,,195000.0
+3,bash;nginx;администрирование серверов linux,19,,155000.0
+3,bash;postgresql;rabbitmq,18,,237500.0
+3,bash;postgresql;redis,18,,250000.0
+3,bash;postgresql;sql,10,,121800.0
+3,bash;postgresql;terraform,22,,235000.0
+3,bash;postgresql;zabbix,18,,185000.0
+3,bash;postgresql;администрирование серверов linux,20,,195750.0
+3,bash;prometheus;rabbitmq,12,,235000.0
+3,bash;prometheus;redis,13,,250000.0
+3,bash;prometheus;zabbix,22,,250000.0
+3,bash;prometheus;администрирование серверов linux,13,,250000.0
+3,bash;python;sql,12,,191350.0
+3,bash;python;terraform,22,,197875.0
+3,bash;python;zabbix,23,,220000.0
+3,bash;python;администрирование серверов linux,21,,195750.0
+3,bash;rabbitmq;redis,16,,250000.0
+3,bash;redis;terraform,10,,250000.0
+3,bash;terraform;zabbix,13,,220000.0
+3,c++;cmake;python,12,,145725.0
+3,ci/cd;devops;docker-compose,11,,300000.0
+3,ci/cd;devops;elasticsearch,10,,200000.0
+3,ci/cd;devops;elk,23,,265000.0
+3,ci/cd;devops;gitlab ci,14,,300000.0
+3,ci/cd;devops;jenkins,17,,250000.0
+3,ci/cd;devops;kafka,14,,257500.0
+3,ci/cd;devops;mysql,15,,200000.0
+3,ci/cd;devops;rabbitmq,16,,180000.0
+3,ci/cd;devops;redis,12,,200000.0
+3,ci/cd;devops;sql,12,,200000.0
+3,ci/cd;devops;terraform,24,,250000.0
+3,ci/cd;devops;zabbix,25,,300000.0
+3,ci/cd;devops;администрирование серверов linux,25,,200000.0
+3,ci/cd;devops;субд,11,,335000.0
+3,ci/cd;docker;docker-compose,20,,247500.0
+3,ci/cd;docker;elasticsearch,13,,200000.0
+3,ci/cd;docker;gitlab ci,11,,254475.0
+3,ci/cd;docker;jenkins,21,,225000.0
+3,ci/cd;docker;kafka,14,,257500.0
+3,ci/cd;docker;mongodb,10,,185000.0
+3,ci/cd;docker;mysql,26,,200000.0
+3,ci/cd;docker;php,11,,150000.0
+3,ci/cd;docker;rabbitmq,26,,200000.0
+3,ci/cd;docker;redis,17,,200000.0
+3,ci/cd;docker;sql,14,,200000.0
+3,ci/cd;docker;субд,16,,270000.0
+3,ci/cd;docker-compose;git,10,,240000.0
+3,ci/cd;docker-compose;gitlab,10,,247500.0
+3,ci/cd;docker-compose;kubernetes,17,,300000.0
+3,ci/cd;docker-compose;linux,15,,150000.0
+3,ci/cd;docker-compose;nginx,13,,150000.0
+3,ci/cd;docker-compose;postgresql,10,,200000.0
+3,ci/cd;docker-compose;prometheus,14,,300000.0
+3,ci/cd;elasticsearch;grafana,11,,200000.0
+3,ci/cd;elasticsearch;linux,12,,200000.0
+3,ci/cd;elasticsearch;prometheus,11,,200000.0
+3,ci/cd;elk;git,10,,284737.5
+3,ci/cd;elk;gitlab,19,,326250.0
+3,ci/cd;elk;grafana,22,,200000.0
+3,ci/cd;elk;jenkins,10,,257500.0
+3,ci/cd;elk;kubernetes,22,,252237.5
+3,ci/cd;elk;nginx,19,,200000.0
+3,ci/cd;elk;postgresql,19,,240000.0
+3,ci/cd;elk;prometheus,21,,250000.0
+3,ci/cd;elk;python,15,,350000.0
+3,ci/cd;elk;zabbix,18,,200000.0
+3,ci/cd;elk;субд,10,,307500.0
+3,ci/cd;git;gitlab,29,,239250.0
+3,ci/cd;git;gitlab ci,12,,300000.0
+3,ci/cd;git;grafana,21,,140000.0
+3,ci/cd;git;jenkins,13,,350000.0
+3,ci/cd;git;mysql,11,,175800.0
+3,ci/cd;git;prometheus,22,,222237.5
+3,ci/cd;git;rabbitmq,12,,155000.0
+3,ci/cd;git;terraform,12,,262500.0
+3,ci/cd;git;zabbix,12,,287500.0
+3,ci/cd;git;администрирование серверов linux,23,,195750.0
+3,ci/cd;gitlab;gitlab ci,11,,300000.0
+3,ci/cd;gitlab;jenkins,12,,294625.0
+3,ci/cd;gitlab;nginx,28,,200000.0
+3,ci/cd;gitlab;prometheus,28,,300000.0
+3,ci/cd;gitlab;terraform,16,,242500.0
+3,ci/cd;gitlab;zabbix,23,,350000.0
+3,ci/cd;gitlab;администрирование серверов linux,15,,195750.0
+3,ci/cd;gitlab;субд,10,,316375.0
+3,ci/cd;gitlab ci;kubernetes,11,,254475.0
+3,ci/cd;gitlab ci;linux,15,,300000.0
+3,ci/cd;gitlab ci;postgresql,10,,330000.0
+3,ci/cd;grafana;jenkins,12,,200000.0
+3,ci/cd;grafana;kafka,10,,270000.0
+3,ci/cd;grafana;mysql,18,,195000.0
+3,ci/cd;grafana;nginx,25,,180000.0
+3,ci/cd;grafana;php,10,,155000.0
+3,ci/cd;grafana;postgresql,28,,200000.0
+3,ci/cd;grafana;python,25,,190000.0
+3,ci/cd;grafana;rabbitmq,14,,200000.0
+3,ci/cd;grafana;redis,11,,200000.0
+3,ci/cd;grafana;terraform,23,,215000.0
+3,ci/cd;grafana;zabbix,28,,270000.0
+3,ci/cd;grafana;администрирование серверов linux,14,,200000.0
+3,ci/cd;helm;kubernetes,12,,325625.0
+3,ci/cd;jenkins;kubernetes,18,,237500.0
+3,ci/cd;jenkins;linux,25,,250000.0
+3,ci/cd;jenkins;nginx,11,,265000.0
+3,ci/cd;jenkins;postgresql,16,,225000.0
+3,ci/cd;jenkins;prometheus,10,,195000.0
+3,ci/cd;jenkins;python,17,,275000.0
+3,ci/cd;jenkins;terraform,11,,250000.0
+3,ci/cd;kafka;kubernetes,14,,300000.0
+3,ci/cd;kafka;linux,12,,257500.0
+3,ci/cd;kafka;postgresql,13,,250000.0
+3,ci/cd;kubernetes;mongodb,11,,180000.0
+3,ci/cd;kubernetes;mysql,17,,180000.0
+3,ci/cd;kubernetes;python,29,,220000.0
+3,ci/cd;kubernetes;rabbitmq,15,,240000.0
+3,ci/cd;kubernetes;администрирование серверов linux,20,,215000.0
+3,ci/cd;kubernetes;субд,11,,282750.0
+3,ci/cd;linux;mongodb,13,,190000.0
+3,ci/cd;linux;mysql,25,,200000.0
+3,ci/cd;linux;php,10,,155000.0
+3,ci/cd;linux;rabbitmq,28,,200000.0
+3,ci/cd;linux;redis,16,,200000.0
+3,ci/cd;linux;sql,12,,187500.0
+3,ci/cd;linux;terraform,27,,250000.0
+3,ci/cd;linux;субд,14,,278875.0
+3,ci/cd;linux;удаленная работа,10,,262500.0
+3,ci/cd;mongodb;postgresql,14,,185000.0
+3,ci/cd;mysql;nginx,21,,190000.0
+3,ci/cd;mysql;postgresql,20,,179175.0
+3,ci/cd;mysql;prometheus,14,,190000.0
+3,ci/cd;mysql;python,10,,167500.0
+3,ci/cd;mysql;rabbitmq,13,,200000.0
+3,ci/cd;mysql;redis,13,,200000.0
+3,ci/cd;mysql;terraform,11,,190000.0
+3,ci/cd;nginx;prometheus,28,,200000.0
+3,ci/cd;nginx;python,27,,200000.0
+3,ci/cd;nginx;rabbitmq,16,,160000.0
+3,ci/cd;nginx;redis,14,,200000.0
+3,ci/cd;nginx;terraform,14,,181350.0
+3,ci/cd;nginx;zabbix,18,,181350.0
+3,ci/cd;nginx;администрирование серверов linux,19,,200000.0
+3,ci/cd;postgresql;prometheus,24,,250000.0
+3,ci/cd;postgresql;python,27,,195750.0
+3,ci/cd;postgresql;rabbitmq,16,,187900.0
+3,ci/cd;postgresql;redis,13,,200000.0
+3,ci/cd;postgresql;terraform,14,,202500.0
+3,ci/cd;postgresql;zabbix,14,,177500.0
+3,ci/cd;postgresql;администрирование серверов linux,19,,200000.0
+3,ci/cd;prometheus;python,25,,275000.0
+3,ci/cd;prometheus;rabbitmq,11,,200000.0
+3,ci/cd;prometheus;redis,11,,200000.0
+3,ci/cd;prometheus;terraform,20,,250000.0
+3,ci/cd;prometheus;zabbix,22,,325000.0
+3,ci/cd;prometheus;администрирование серверов linux,15,,225000.0
+3,ci/cd;python;sql,10,,167500.0
+3,ci/cd;python;terraform,10,,237500.0
+3,ci/cd;python;zabbix,17,,350000.0
+3,ci/cd;python;администрирование серверов linux,13,,195750.0
+3,ci/cd;python;субд,11,,335000.0
+3,ci/cd;rabbitmq;redis,12,,200000.0
+3,ci/cd;rabbitmq;администрирование серверов linux,12,,200000.0
+3,ci/cd;terraform;zabbix,17,,275000.0
+3,ci/cd;zabbix;администрирование серверов linux,10,,196350.0
+3,clickhouse;devops;docker,16,,200000.0
+3,clickhouse;devops;linux,13,,200000.0
+3,clickhouse;devops;nginx,12,,200000.0
+3,clickhouse;docker;elasticsearch,12,,250000.0
+3,clickhouse;docker;grafana,16,,200000.0
+3,clickhouse;docker;kubernetes,13,,250000.0
+3,clickhouse;docker;linux,21,,250000.0
+3,clickhouse;docker;nginx,14,,200000.0
+3,clickhouse;docker;postgresql,18,,250000.0
+3,clickhouse;docker;prometheus,13,,250000.0
+3,clickhouse;docker;python,10,,300000.0
+3,clickhouse;docker;rabbitmq,13,,200000.0
+3,clickhouse;docker;redis,18,,232500.0
+3,clickhouse;elasticsearch;redis,11,,250000.0
+3,clickhouse;grafana;linux,14,,207500.0
+3,clickhouse;grafana;prometheus,10,,250000.0
+3,clickhouse;grafana;rabbitmq,11,,250000.0
+3,clickhouse;grafana;redis,11,,250000.0
+3,clickhouse;kubernetes;linux,13,,250000.0
+3,clickhouse;kubernetes;postgresql,12,,250000.0
+3,clickhouse;kubernetes;prometheus,12,,252237.5
+3,clickhouse;linux;nginx,13,,200000.0
+3,clickhouse;linux;postgresql,17,,250000.0
+3,clickhouse;linux;prometheus,13,,250000.0
+3,clickhouse;linux;python,10,,300000.0
+3,clickhouse;linux;rabbitmq,13,,200000.0
+3,clickhouse;linux;redis,14,,250000.0
+3,clickhouse;postgresql;prometheus,11,,250000.0
+3,clickhouse;postgresql;redis,12,,250000.0
+3,clickhouse;prometheus;rabbitmq,10,,250000.0
+3,clickhouse;prometheus;redis,10,,250000.0
+3,clickhouse;rabbitmq;redis,12,,250000.0
+3,debian;docker;linux,12,,120000.0
+3,debian;linux;nginx,11,,100000.0
+3,debian;linux;postgresql,10,,126150.0
+3,devops;docker;docker-compose,12,,300000.0
+3,devops;docker;elasticsearch,14,,200000.0
+3,devops;docker;gitlab ci,17,,239250.0
+3,devops;docker;helm,13,,210000.0
+3,devops;docker;jenkins,23,,200000.0
+3,devops;docker;kafka,23,,250000.0
+3,devops;docker;php,13,,175000.0
+3,devops;docker;rabbitmq,20,,190000.0
+3,devops;docker;redis,23,,200000.0
+3,devops;docker;sql,28,,204400.0
+3,devops;docker;unix,15,,200000.0
+3,devops;docker;vmware,13,,169650.0
+3,devops;docker;автоматизация процессов,12,,252500.0
+3,devops;docker;администрирование,16,,151500.0
+3,devops;docker;английский язык,12,,275000.0
+3,devops;docker;мониторинг,13,,250000.0
+3,devops;docker;сетевые технологии,10,,275000.0
+3,devops;docker;субд,11,,335000.0
+3,devops;docker-compose;kubernetes,10,,360000.0
+3,devops;docker-compose;prometheus,10,,300000.0
+3,devops;elasticsearch;grafana,12,,200000.0
+3,devops;elasticsearch;kubernetes,12,,162500.0
+3,devops;elasticsearch;linux,14,,200000.0
+3,devops;elasticsearch;prometheus,12,,200000.0
+3,devops;elasticsearch;redis,10,,200000.0
+3,devops;elk;git,24,,177500.0
+3,devops;elk;gitlab,25,,290000.0
+3,devops;elk;jenkins,11,,265000.0
+3,devops;elk;mysql,12,,200000.0
+3,devops;elk;nginx,22,,257500.0
+3,devops;elk;postgresql,26,,200000.0
+3,devops;elk;python,21,,304500.0
+3,devops;elk;terraform,22,,300000.0
+3,devops;elk;администрирование серверов linux,19,,200000.0
+3,devops;elk;субд,11,,265000.0
+3,devops;git;gitlab ci,14,,300000.0
+3,devops;git;jenkins,17,,250000.0
+3,devops;git;kafka,12,,155000.0
+3,devops;git;mysql,19,,135000.0
+3,devops;git;rabbitmq,11,,155000.0
+3,devops;git;sql,15,,175000.0
+3,devops;git;terraform,23,,200000.0
+3,devops;git;unix,13,,210000.0
+3,devops;git;vmware,12,,162325.0
+3,devops;git;zabbix,25,,200000.0
+3,devops;git;администрирование,18,,150000.0
+3,devops;git;администрирование серверов linux,29,,169650.0
+3,devops;git;английский язык,10,,139000.0
+3,devops;gitlab;gitlab ci,12,,300000.0
+3,devops;gitlab;jenkins,11,,350000.0
+3,devops;gitlab;mysql,14,,200000.0
+3,devops;gitlab;redis,11,,200000.0
+3,devops;gitlab;sql,12,,187500.0
+3,devops;gitlab;terraform,19,,290000.0
+3,devops;gitlab;zabbix,25,,250000.0
+3,devops;gitlab;администрирование серверов linux,23,,200000.0
+3,devops;gitlab ci;kubernetes,14,,277237.5
+3,devops;gitlab ci;linux,16,,300000.0
+3,devops;gitlab ci;nginx,10,,300000.0
+3,devops;gitlab ci;postgresql,12,,300000.0
+3,devops;go;linux,11,,300000.0
+3,devops;golang;linux,11,,175000.0
+3,devops;grafana;helm,10,,210000.0
+3,devops;grafana;jenkins,14,,220000.0
+3,devops;grafana;kafka,22,,257500.0
+3,devops;grafana;mysql,23,,200000.0
+3,devops;grafana;python,27,,200000.0
+3,devops;grafana;rabbitmq,14,,190000.0
+3,devops;grafana;redis,14,,200000.0
+3,devops;grafana;sql,15,,250000.0
+3,devops;grafana;администрирование серверов linux,29,,200000.0
+3,devops;grafana;мониторинг,13,,250000.0
+3,devops;helm;kubernetes,15,,239250.0
+3,devops;helm;linux,12,,210000.0
+3,devops;jenkins;kubernetes,21,,210000.0
+3,devops;jenkins;linux,27,,220000.0
+3,devops;jenkins;nginx,16,,210000.0
+3,devops;jenkins;postgresql,18,,229625.0
+3,devops;jenkins;prometheus,11,,210000.0
+3,devops;jenkins;python,16,,270000.0
+3,devops;jenkins;sql,11,,150000.0
+3,devops;jenkins;zabbix,12,,117500.0
+3,devops;kafka;kubernetes,25,,265000.0
+3,devops;kafka;linux,22,,257500.0
+3,devops;kafka;nginx,14,,200000.0
+3,devops;kafka;postgresql,24,,250000.0
+3,devops;kafka;prometheus,13,,250000.0
+3,devops;kafka;terraform,13,,304500.0
+3,devops;kafka;zabbix,13,,300000.0
+3,devops;kafka;администрирование серверов linux,12,,250000.0
+3,devops;kubernetes;mongodb,10,,207500.0
+3,devops;kubernetes;mysql,24,,200000.0
+3,devops;kubernetes;rabbitmq,12,,230000.0
+3,devops;kubernetes;redis,19,,200000.0
+3,devops;kubernetes;sql,19,,254475.0
+3,devops;kubernetes;unix,12,,200000.0
+3,devops;kubernetes;администрирование,10,,169650.0
+3,devops;kubernetes;английский язык,15,,300000.0
+3,devops;kubernetes;мониторинг,12,,277250.0
+3,devops;kubernetes;субд,13,,275000.0
+3,devops;linux;php,11,,150000.0
+3,devops;linux;rabbitmq,20,,180000.0
+3,devops;linux;redis,21,,200000.0
+3,devops;linux;unix,12,,210000.0
+3,devops;linux;vmware,12,,162325.0
+3,devops;linux;автоматизация процессов,12,,252500.0
+3,devops;linux;администрирование,18,,169650.0
+3,devops;linux;английский язык,17,,210000.0
+3,devops;linux;базы данных,10,,250000.0
+3,devops;linux;мониторинг,13,,250000.0
+3,devops;linux;работа с базами данных,10,,208800.0
+3,devops;linux;субд,17,,265000.0
+3,devops;ms sql;postgresql,11,,250000.0
+3,devops;mysql;nginx,28,,200000.0
+3,devops;mysql;postgresql,29,,200000.0
+3,devops;mysql;prometheus,15,,150000.0
+3,devops;mysql;python,11,,200000.0
+3,devops;mysql;rabbitmq,10,,200000.0
+3,devops;mysql;redis,14,,200000.0
+3,devops;mysql;sql,11,,200000.0
+3,devops;mysql;terraform,13,,190000.0
+3,devops;mysql;zabbix,13,,200000.0
+3,devops;mysql;администрирование серверов linux,18,,200000.0
+3,devops;nginx;rabbitmq,18,,170000.0
+3,devops;nginx;redis,16,,200000.0
+3,devops;nginx;sql,16,,200000.0
+3,devops;nginx;terraform,17,,190000.0
+3,devops;nginx;zabbix,21,,182700.0
+3,devops;nginx;администрирование,11,,150000.0
+3,devops;postgresql;rabbitmq,14,,180000.0
+3,devops;postgresql;redis,18,,200000.0
+3,devops;postgresql;sql,20,,204400.0
+3,devops;postgresql;terraform,27,,250000.0
+3,devops;postgresql;английский язык,13,,185000.0
+3,devops;postgresql;работа с базами данных,12,,250000.0
+3,devops;postgresql;субд,11,,200000.0
+3,devops;prometheus;rabbitmq,13,,200000.0
+3,devops;prometheus;redis,12,,200000.0
+3,devops;prometheus;английский язык,11,,185000.0
+3,devops;prometheus;мониторинг,11,,304500.0
+3,devops;prometheus;субд,13,,275000.0
+3,devops;python;rabbitmq,10,,180000.0
+3,devops;python;sql,14,,200000.0
+3,devops;python;terraform,10,,287500.0
+3,devops;python;zabbix,25,,200000.0
+3,devops;python;администрирование серверов linux,25,,185000.0
+3,devops;python;английский язык,10,,155000.0
+3,devops;python;субд,16,,232500.0
+3,devops;rabbitmq;redis,10,,200000.0
+3,devops;rabbitmq;администрирование серверов linux,10,,177500.0
+3,devops;redis;администрирование серверов linux,10,,200000.0
+3,devops;sql;zabbix,10,,175000.0
+3,devops;sql;администрирование серверов linux,11,,200000.0
+3,devops;terraform;zabbix,27,,300000.0
+3,devops;terraform;администрирование серверов linux,13,,275000.0
+3,devops;zabbix;администрирование серверов linux,20,,183850.0
+3,devops;zabbix;субд,13,,265000.0
+3,devops;администрирование серверов linux;английский язык,13,,210000.0
+3,docker;docker-compose;git,13,,217500.0
+3,docker;docker-compose;gitlab,12,,247500.0
+3,docker;docker-compose;grafana,10,,140000.0
+3,docker;docker-compose;kubernetes,20,,300000.0
+3,docker;docker-compose;linux,20,,218750.0
+3,docker;docker-compose;nginx,15,,150000.0
+3,docker;docker-compose;postgresql,13,,300000.0
+3,docker;docker-compose;prometheus,15,,300000.0
+3,docker;elasticsearch;grafana,24,,205000.0
+3,docker;elasticsearch;jenkins,15,,250000.0
+3,docker;elasticsearch;kubernetes,21,,220000.0
+3,docker;elasticsearch;linux,20,,200000.0
+3,docker;elasticsearch;mysql,10,,200000.0
+3,docker;elasticsearch;nginx,10,,200000.0
+3,docker;elasticsearch;postgresql,18,,250000.0
+3,docker;elasticsearch;prometheus,22,,205000.0
+3,docker;elasticsearch;rabbitmq,13,,200000.0
+3,docker;elasticsearch;redis,19,,200000.0
+3,docker;elasticsearch;terraform,12,,230000.0
+3,docker;elk;git,23,,182700.0
+3,docker;elk;haproxy,11,,230000.0
+3,docker;elk;helm,10,,235000.0
+3,docker;elk;jenkins,18,,230000.0
+3,docker;elk;mongodb,10,,252237.5
+3,docker;elk;mysql,16,,200000.0
+3,docker;elk;python,29,,230000.0
+3,docker;elk;rabbitmq,16,,250000.0
+3,docker;elk;redis,15,,200000.0
+3,docker;elk;администрирование серверов linux,16,,200000.0
+3,docker;elk;субд,10,,307500.0
+3,docker;git;gitlab ci,15,,254475.0
+3,docker;git;helm,13,,239250.0
+3,docker;git;jenkins,20,,200000.0
+3,docker;git;kafka,15,,250000.0
+3,docker;git;mysql,25,,150000.0
+3,docker;git;rabbitmq,17,,155000.0
+3,docker;git;redis,12,,190000.0
+3,docker;git;sql,25,,175800.0
+3,docker;git;terraform,26,,195000.0
+3,docker;git;unix,14,,205000.0
+3,docker;git;vmware,13,,169650.0
+3,docker;git;администрирование,15,,150000.0
+3,docker;gitlab;gitlab ci,13,,261000.0
+3,docker;gitlab;helm,12,,215000.0
+3,docker;gitlab;jenkins,15,,210000.0
+3,docker;gitlab;mysql,22,,200000.0
+3,docker;gitlab;php,12,,175000.0
+3,docker;gitlab;rabbitmq,10,,282500.0
+3,docker;gitlab;redis,20,,250000.0
+3,docker;gitlab;sql,15,,200000.0
+3,docker;gitlab;администрирование серверов linux,26,,200000.0
+3,docker;gitlab;субд,11,,282750.0
+3,docker;gitlab ci;grafana,12,,230500.0
+3,docker;gitlab ci;kubernetes,23,,261000.0
+3,docker;gitlab ci;linux,19,,200000.0
+3,docker;gitlab ci;prometheus,14,,257737.5
+3,docker;gitlab ci;terraform,12,,250125.0
+3,docker;golang;linux,11,,175000.0
+3,docker;grafana;haproxy,12,,230000.0
+3,docker;grafana;helm,19,,210000.0
+3,docker;grafana;kafka,24,,250000.0
+3,docker;grafana;mongodb,10,,185000.0
+3,docker;grafana;php,13,,175000.0
+3,docker;grafana;powershell,11,,230000.0
+3,docker;grafana;rabbitmq,26,,250000.0
+3,docker;grafana;sql,20,,257500.0
+3,docker;grafana;tcp/ip,10,,200000.0
+3,docker;grafana;ubuntu,10,,177000.0
+3,docker;grafana;администрирование серверов linux,29,,200000.0
+3,docker;grafana;мониторинг,12,,277250.0
+3,docker;haproxy;jenkins,11,,230000.0
+3,docker;haproxy;kubernetes,13,,230000.0
+3,docker;haproxy;linux,15,,230000.0
+3,docker;haproxy;nginx,16,,230000.0
+3,docker;haproxy;python,12,,230000.0
+3,docker;helm;kubernetes,27,,240000.0
+3,docker;helm;linux,23,,240000.0
+3,docker;helm;prometheus,16,,210000.0
+3,docker;helm;terraform,12,,285000.0
+3,docker;jenkins;kafka,12,,250000.0
+3,docker;jenkins;mysql,11,,180000.0
+3,docker;jenkins;nginx,25,,230000.0
+3,docker;jenkins;postgresql,25,,250000.0
+3,docker;jenkins;prometheus,27,,250000.0
+3,docker;jenkins;python,24,,230000.0
+3,docker;jenkins;rabbitmq,10,,237500.0
+3,docker;jenkins;redis,10,,235000.0
+3,docker;jenkins;sql,10,,200000.0
+3,docker;jenkins;terraform,18,,230000.0
+3,docker;jenkins;zabbix,21,,230000.0
+3,docker;kafka;nginx,13,,200000.0
+3,docker;kafka;postgresql,27,,250000.0
+3,docker;kafka;prometheus,17,,250000.0
+3,docker;kafka;rabbitmq,13,,250000.0
+3,docker;kafka;redis,10,,250000.0
+3,docker;kafka;terraform,14,,250000.0
+3,docker;kafka;zabbix,10,,302250.0
+3,docker;kafka;администрирование серверов linux,10,,250000.0
+3,docker;kubernetes;mongodb,17,,250000.0
+3,docker;kubernetes;openshift,11,,325000.0
+3,docker;kubernetes;php,14,,187500.0
+3,docker;kubernetes;powershell,10,,230000.0
+3,docker;kubernetes;rabbitmq,28,,250000.0
+3,docker;kubernetes;tcp/ip,11,,200000.0
+3,docker;kubernetes;teamcity,14,,250000.0
+3,docker;kubernetes;unix,13,,200000.0
+3,docker;kubernetes;windows server,14,,250000.0
+3,docker;kubernetes;английский язык,15,,300000.0
+3,docker;kubernetes;мониторинг,11,,304500.0
+3,docker;kubernetes;субд,12,,278875.0
+3,docker;linux;mongodb,12,,232500.0
+3,docker;linux;openstack,10,,171825.0
+3,docker;linux;php,20,,150000.0
+3,docker;linux;powershell,12,,230000.0
+3,docker;linux;proxmox,10,,180000.0
+3,docker;linux;tcp/ip,11,,150000.0
+3,docker;linux;teamcity,14,,250000.0
+3,docker;linux;unix,13,,210000.0
+3,docker;linux;vmware,15,,169650.0
+3,docker;linux;windows server,13,,230000.0
+3,docker;linux;автоматизация процессов,11,,275000.0
+3,docker;linux;администрирование,13,,153000.0
+3,docker;linux;английский язык,18,,250000.0
+3,docker;linux;мониторинг,14,,225000.0
+3,docker;linux;сетевые технологии,10,,275000.0
+3,docker;linux;субд,15,,275000.0
+3,docker;mongodb;mysql,10,,185000.0
+3,docker;mongodb;nginx,11,,190000.0
+3,docker;mongodb;postgresql,11,,190000.0
+3,docker;ms sql;postgresql,13,,200000.0
+3,docker;mysql;php,12,,175000.0
+3,docker;mysql;prometheus,25,,175000.0
+3,docker;mysql;python,18,,162500.0
+3,docker;mysql;rabbitmq,14,,200000.0
+3,docker;mysql;redis,20,,200000.0
+3,docker;mysql;sql,12,,187900.0
+3,docker;mysql;terraform,19,,190000.0
+3,docker;mysql;zabbix,24,,200000.0
+3,docker;mysql;администрирование серверов linux,22,,200000.0
+3,docker;nginx;php,13,,150000.0
+3,docker;nginx;rabbitmq,23,,180000.0
+3,docker;nginx;redis,27,,200000.0
+3,docker;nginx;site reliability engineering,11,,230000.0
+3,docker;nginx;sql,16,,200000.0
+3,docker;nginx;terraform,24,,181350.0
+3,docker;nginx;ubuntu,11,,174000.0
+3,docker;nginx;unix,11,,200000.0
+3,docker;nginx;администрирование,11,,150000.0
+3,docker;php;postgresql,10,,162500.0
+3,docker;php;python,11,,175000.0
+3,docker;postgresql;rabbitmq,25,,225000.0
+3,docker;postgresql;sql,19,,208800.0
+3,docker;postgresql;vmware,12,,177500.0
+3,docker;powershell;python,11,,230000.0
+3,docker;powershell;windows server,10,,230000.0
+3,docker;prometheus;rabbitmq,21,,250000.0
+3,docker;prometheus;redis,25,,250000.0
+3,docker;prometheus;sql,15,,200000.0
+3,docker;prometheus;teamcity,10,,250000.0
+3,docker;prometheus;мониторинг,11,,304500.0
+3,docker;python;rabbitmq,13,,180000.0
+3,docker;python;redis,12,,210000.0
+3,docker;python;sql,22,,191350.0
+3,docker;python;tcp/ip,10,,191350.0
+3,docker;python;terraform,22,,215000.0
+3,docker;python;windows server,10,,230000.0
+3,docker;python;администрирование серверов linux,19,,200000.0
+3,docker;python;субд,11,,335000.0
+3,docker;rabbitmq;redis,22,,250000.0
+3,docker;rabbitmq;terraform,13,,250000.0
+3,docker;rabbitmq;администрирование серверов linux,13,,200000.0
+3,docker;redis;terraform,15,,250000.0
+3,docker;redis;zabbix,12,,210000.0
+3,docker;redis;администрирование серверов linux,11,,200000.0
+3,docker;sql;terraform,11,,300000.0
+3,docker;sql;zabbix,11,,250000.0
+3,docker;terraform;администрирование серверов linux,14,,225000.0
+3,docker;zabbix;администрирование серверов linux,20,,200000.0
+3,docker-compose;git;linux,13,,217500.0
+3,docker-compose;git;prometheus,10,,140000.0
+3,docker-compose;gitlab;kubernetes,10,,260000.0
+3,docker-compose;gitlab;linux,11,,275000.0
+3,docker-compose;gitlab;postgresql,10,,260000.0
+3,docker-compose;kubernetes;linux,14,,185000.0
+3,docker-compose;kubernetes;nginx,12,,150000.0
+3,docker-compose;kubernetes;postgresql,11,,220000.0
+3,docker-compose;kubernetes;prometheus,12,,300000.0
+3,docker-compose;linux;nginx,14,,150000.0
+3,docker-compose;linux;postgresql,14,,260000.0
+3,docker-compose;linux;python,10,,200000.0
+3,elasticsearch;grafana;jenkins,14,,250000.0
+3,elasticsearch;grafana;kubernetes,23,,250000.0
+3,elasticsearch;grafana;linux,20,,200000.0
+3,elasticsearch;grafana;postgresql,22,,250000.0
+3,elasticsearch;grafana;prometheus,22,,213750.0
+3,elasticsearch;grafana;rabbitmq,17,,250000.0
+3,elasticsearch;grafana;redis,21,,220000.0
+3,elasticsearch;grafana;terraform,11,,250000.0
+3,elasticsearch;jenkins;kubernetes,12,,250000.0
+3,elasticsearch;jenkins;postgresql,11,,250000.0
+3,elasticsearch;jenkins;prometheus,10,,250000.0
+3,elasticsearch;kubernetes;linux,15,,220000.0
+3,elasticsearch;kubernetes;postgresql,21,,250000.0
+3,elasticsearch;kubernetes;prometheus,17,,250000.0
+3,elasticsearch;kubernetes;rabbitmq,13,,250000.0
+3,elasticsearch;kubernetes;redis,17,,250000.0
+3,elasticsearch;kubernetes;terraform,12,,230000.0
+3,elasticsearch;linux;postgresql,16,,250000.0
+3,elasticsearch;linux;prometheus,17,,200000.0
+3,elasticsearch;linux;rabbitmq,14,,225000.0
+3,elasticsearch;linux;redis,17,,200000.0
+3,elasticsearch;linux;terraform,10,,250000.0
+3,elasticsearch;nginx;prometheus,10,,200000.0
+3,elasticsearch;postgresql;prometheus,16,,250000.0
+3,elasticsearch;postgresql;rabbitmq,17,,250000.0
+3,elasticsearch;postgresql;redis,16,,250000.0
+3,elasticsearch;postgresql;terraform,10,,250000.0
+3,elasticsearch;prometheus;rabbitmq,10,,225000.0
+3,elasticsearch;prometheus;redis,12,,200000.0
+3,elasticsearch;prometheus;terraform,11,,250000.0
+3,elasticsearch;rabbitmq;redis,17,,250000.0
+3,elk;git;gitlab,13,,250000.0
+3,elk;git;grafana,17,,182700.0
+3,elk;git;kubernetes,20,,183850.0
+3,elk;git;linux,28,,233750.0
+3,elk;git;nginx,14,,233750.0
+3,elk;git;postgresql,19,,250000.0
+3,elk;git;prometheus,26,,181350.0
+3,elk;git;python,15,,185000.0
+3,elk;git;terraform,10,,216350.0
+3,elk;git;zabbix,13,,135000.0
+3,elk;git;администрирование серверов linux,15,,125000.0
+3,elk;gitlab;mysql,11,,180000.0
+3,elk;gitlab;nginx,19,,250000.0
+3,elk;gitlab;postgresql,23,,220000.0
+3,elk;gitlab;prometheus,27,,250000.0
+3,elk;gitlab;python,21,,275000.0
+3,elk;gitlab;redis,12,,235000.0
+3,elk;gitlab;terraform,15,,200000.0
+3,elk;gitlab;zabbix,19,,200000.0
+3,elk;gitlab;администрирование серверов linux,10,,200000.0
+3,elk;grafana;haproxy,11,,230000.0
+3,elk;grafana;jenkins,14,,230000.0
+3,elk;grafana;kafka,10,,304500.0
+3,elk;grafana;mysql,14,,190000.0
+3,elk;grafana;postgresql,25,,200000.0
+3,elk;grafana;python,25,,230000.0
+3,elk;grafana;rabbitmq,12,,225000.0
+3,elk;grafana;redis,13,,200000.0
+3,elk;grafana;администрирование серверов linux,17,,200000.0
+3,elk;haproxy;linux,11,,230000.0
+3,elk;haproxy;nginx,11,,230000.0
+3,elk;helm;kubernetes,11,,250000.0
+3,elk;helm;linux,11,,250000.0
+3,elk;jenkins;kubernetes,17,,230000.0
+3,elk;jenkins;linux,18,,250000.0
+3,elk;jenkins;nginx,16,,230000.0
+3,elk;jenkins;postgresql,11,,250000.0
+3,elk;jenkins;python,14,,240000.0
+3,elk;jenkins;zabbix,14,,230000.0
+3,elk;kafka;kubernetes,10,,304500.0
+3,elk;kafka;linux,10,,304500.0
+3,elk;kubernetes;mongodb,10,,252237.5
+3,elk;kubernetes;mysql,10,,200000.0
+3,elk;kubernetes;nginx,21,,230000.0
+3,elk;kubernetes;redis,11,,220000.0
+3,elk;kubernetes;администрирование серверов linux,13,,200000.0
+3,elk;kubernetes;субд,13,,185000.0
+3,elk;linux;mysql,13,,200000.0
+3,elk;linux;rabbitmq,16,,225000.0
+3,elk;linux;redis,14,,208750.0
+3,elk;linux;администрирование серверов linux,19,,200000.0
+3,elk;linux;субд,13,,250000.0
+3,elk;mysql;nginx,12,,177500.0
+3,elk;mysql;prometheus,13,,180000.0
+3,elk;mysql;zabbix,10,,190000.0
+3,elk;mysql;администрирование серверов linux,11,,200000.0
+3,elk;nginx;postgresql,16,,250000.0
+3,elk;nginx;prometheus,22,,200000.0
+3,elk;nginx;python,21,,250000.0
+3,elk;nginx;rabbitmq,13,,200000.0
+3,elk;nginx;redis,11,,250000.0
+3,elk;nginx;zabbix,21,,230000.0
+3,elk;nginx;администрирование серверов linux,12,,190000.0
+3,elk;postgresql;python,20,,200000.0
+3,elk;postgresql;terraform,14,,235000.0
+3,elk;postgresql;zabbix,20,,167500.0
+3,elk;postgresql;администрирование серверов linux,13,,185000.0
+3,elk;prometheus;python,22,,235000.0
+3,elk;prometheus;rabbitmq,13,,250000.0
+3,elk;prometheus;redis,11,,220000.0
+3,elk;prometheus;администрирование серверов linux,19,,125000.0
+3,elk;prometheus;субд,11,,265000.0
+3,elk;python;terraform,11,,220000.0
+3,elk;python;zabbix,28,,230000.0
+3,elk;python;администрирование серверов linux,10,,155000.0
+3,elk;python;субд,11,,265000.0
+3,elk;terraform;zabbix,23,,300000.0
+3,elk;zabbix;администрирование серверов linux,14,,182500.0
+3,elk;zabbix;субд,11,,265000.0
+3,git;gitlab;gitlab ci,12,,330000.0
+3,git;gitlab;grafana,18,,177500.0
+3,git;gitlab;jenkins,11,,350000.0
+3,git;gitlab;kubernetes,22,,232500.0
+3,git;gitlab;mysql,11,,200000.0
+3,git;gitlab;nginx,20,,233750.0
+3,git;gitlab;postgresql,22,,219625.0
+3,git;gitlab;prometheus,20,,232500.0
+3,git;gitlab;python,27,,195750.0
+3,git;gitlab;sql,12,,178850.0
+3,git;gitlab;terraform,13,,250000.0
+3,git;gitlab;zabbix,11,,275000.0
+3,git;gitlab;администрирование серверов linux,18,,195750.0
+3,git;gitlab ci;kubernetes,13,,300000.0
+3,git;gitlab ci;linux,15,,300000.0
+3,git;gitlab ci;postgresql,11,,360000.0
+3,git;gitlab ci;prometheus,10,,277237.5
+3,git;grafana;helm,11,,210000.0
+3,git;grafana;jenkins,11,,239250.0
+3,git;grafana;kafka,12,,250000.0
+3,git;grafana;mysql,13,,135000.0
+3,git;grafana;nginx,25,,180000.0
+3,git;grafana;python,29,,180000.0
+3,git;grafana;rabbitmq,10,,165000.0
+3,git;grafana;sql,12,,162500.0
+3,git;grafana;terraform,19,,190000.0
+3,git;grafana;zabbix,17,,300000.0
+3,git;grafana;администрирование серверов linux,15,,180000.0
+3,git;helm;kubernetes,13,,250000.0
+3,git;helm;linux,14,,244625.0
+3,git;helm;prometheus,10,,210000.0
+3,git;jenkins;kubernetes,17,,225000.0
+3,git;jenkins;linux,20,,250000.0
+3,git;jenkins;nginx,10,,237500.0
+3,git;jenkins;postgresql,15,,225000.0
+3,git;jenkins;prometheus,11,,180000.0
+3,git;jenkins;python,13,,300000.0
+3,git;kafka;kubernetes,12,,250000.0
+3,git;kafka;linux,14,,215000.0
+3,git;kafka;nginx,10,,155000.0
+3,git;kafka;postgresql,13,,155000.0
+3,git;kubernetes;mysql,20,,162900.0
+3,git;kubernetes;rabbitmq,11,,180000.0
+3,git;kubernetes;redis,11,,180000.0
+3,git;kubernetes;sql,16,,191350.0
+3,git;kubernetes;unix,10,,205000.0
+3,git;kubernetes;администрирование серверов linux,24,,200000.0
+3,git;kubernetes;английский язык,11,,130500.0
+3,git;linux;mysql,23,,135000.0
+3,git;linux;rabbitmq,17,,155000.0
+3,git;linux;redis,11,,200000.0
+3,git;linux;sql,23,,150000.0
+3,git;linux;terraform,26,,250000.0
+3,git;linux;unix,11,,210000.0
+3,git;linux;vmware,12,,169650.0
+3,git;linux;администрирование,13,,153000.0
+3,git;linux;английский язык,11,,153000.0
+3,git;mysql;nginx,21,,150000.0
+3,git;mysql;postgresql,17,,150000.0
+3,git;mysql;prometheus,12,,142500.0
+3,git;mysql;sql,12,,162900.0
+3,git;mysql;terraform,11,,150000.0
+3,git;mysql;администрирование серверов linux,10,,190000.0
+3,git;nginx;prometheus,22,,190000.0
+3,git;nginx;python,28,,204400.0
+3,git;nginx;rabbitmq,12,,152500.0
+3,git;nginx;redis,10,,208750.0
+3,git;nginx;sql,12,,175000.0
+3,git;nginx;terraform,10,,165000.0
+3,git;nginx;zabbix,14,,190000.0
+3,git;nginx;администрирование,10,,150000.0
+3,git;nginx;администрирование серверов linux,22,,177500.0
+3,git;postgresql;prometheus,22,,182500.0
+3,git;postgresql;rabbitmq,11,,155000.0
+3,git;postgresql;sql,13,,175800.0
+3,git;postgresql;terraform,15,,150000.0
+3,git;postgresql;zabbix,20,,177500.0
+3,git;postgresql;администрирование серверов linux,22,,182500.0
+3,git;prometheus;python,23,,182700.0
+3,git;prometheus;terraform,21,,200000.0
+3,git;prometheus;zabbix,19,,200000.0
+3,git;prometheus;администрирование серверов linux,24,,169650.0
+3,git;python;sql,20,,141775.0
+3,git;python;terraform,10,,262500.0
+3,git;python;zabbix,15,,180000.0
+3,git;python;администрирование серверов linux,20,,162325.0
+3,git;terraform;zabbix,12,,289750.0
+3,git;zabbix;администрирование серверов linux,15,,185000.0
+3,gitlab;gitlab ci;kubernetes,13,,261000.0
+3,gitlab;gitlab ci;linux,15,,300000.0
+3,gitlab;gitlab ci;postgresql,10,,360000.0
+3,gitlab;gitlab ci;python,12,,330000.0
+3,gitlab;grafana;jenkins,12,,224625.0
+3,gitlab;grafana;mysql,18,,200000.0
+3,gitlab;grafana;nginx,22,,208750.0
+3,gitlab;grafana;php,11,,175000.0
+3,gitlab;grafana;python,28,,205000.0
+3,gitlab;grafana;redis,13,,217500.0
+3,gitlab;grafana;sql,12,,178850.0
+3,gitlab;grafana;terraform,27,,261000.0
+3,gitlab;grafana;zabbix,27,,250000.0
+3,gitlab;grafana;администрирование серверов linux,15,,200000.0
+3,gitlab;helm;kubernetes,13,,220000.0
+3,gitlab;helm;linux,11,,220000.0
+3,gitlab;jenkins;kubernetes,12,,235000.0
+3,gitlab;jenkins;linux,13,,260000.0
+3,gitlab;jenkins;nginx,13,,350000.0
+3,gitlab;jenkins;postgresql,13,,350000.0
+3,gitlab;jenkins;prometheus,10,,195000.0
+3,gitlab;jenkins;python,13,,350000.0
+3,gitlab;kubernetes;mysql,18,,200000.0
+3,gitlab;kubernetes;redis,16,,267500.0
+3,gitlab;kubernetes;sql,10,,225000.0
+3,gitlab;kubernetes;администрирование серверов linux,21,,200000.0
+3,gitlab;kubernetes;субд,11,,282750.0
+3,gitlab;linux;mongodb,11,,195750.0
+3,gitlab;linux;mysql,21,,200000.0
+3,gitlab;linux;php,11,,175000.0
+3,gitlab;linux;rabbitmq,11,,275000.0
+3,gitlab;linux;redis,17,,250000.0
+3,gitlab;linux;sql,16,,191350.0
+3,gitlab;linux;terraform,29,,250000.0
+3,gitlab;linux;субд,10,,316375.0
+3,gitlab;mongodb;nginx,11,,250000.0
+3,gitlab;mongodb;postgresql,12,,195750.0
+3,gitlab;mongodb;python,10,,195750.0
+3,gitlab;mysql;nginx,21,,200000.0
+3,gitlab;mysql;postgresql,19,,200000.0
+3,gitlab;mysql;prometheus,14,,177500.0
+3,gitlab;mysql;redis,10,,200000.0
+3,gitlab;mysql;terraform,10,,190000.0
+3,gitlab;mysql;zabbix,17,,200000.0
+3,gitlab;mysql;администрирование серверов linux,15,,200000.0
+3,gitlab;nginx;prometheus,29,,275000.0
+3,gitlab;nginx;python,20,,287500.0
+3,gitlab;nginx;rabbitmq,11,,250000.0
+3,gitlab;nginx;redis,15,,250000.0
+3,gitlab;nginx;terraform,12,,177500.0
+3,gitlab;nginx;zabbix,14,,200000.0
+3,gitlab;nginx;администрирование серверов linux,19,,200000.0
+3,gitlab;postgresql;python,27,,200000.0
+3,gitlab;postgresql;rabbitmq,11,,250000.0
+3,gitlab;postgresql;redis,14,,210000.0
+3,gitlab;postgresql;terraform,15,,220000.0
+3,gitlab;postgresql;zabbix,16,,200000.0
+3,gitlab;postgresql;администрирование серверов linux,22,,200000.0
+3,gitlab;prometheus;python,28,,287500.0
+3,gitlab;prometheus;redis,12,,300000.0
+3,gitlab;prometheus;terraform,27,,250000.0
+3,gitlab;prometheus;zabbix,22,,289750.0
+3,gitlab;prometheus;администрирование серверов linux,15,,275000.0
+3,gitlab;python;terraform,16,,215000.0
+3,gitlab;python;zabbix,21,,275000.0
+3,gitlab;python;администрирование серверов linux,19,,200000.0
+3,gitlab;terraform;zabbix,17,,250000.0
+3,gitlab;terraform;администрирование серверов linux,10,,191350.0
+3,gitlab;zabbix;администрирование серверов linux,14,,200000.0
+3,gitlab ci;grafana;helm,10,,250000.0
+3,gitlab ci;grafana;kubernetes,17,,275000.0
+3,gitlab ci;grafana;postgresql,10,,275000.0
+3,gitlab ci;grafana;prometheus,12,,191350.0
+3,gitlab ci;helm;kubernetes,13,,239250.0
+3,gitlab ci;kubernetes;linux,16,,224625.0
+3,gitlab ci;kubernetes;postgresql,15,,275000.0
+3,gitlab ci;kubernetes;prometheus,14,,257737.5
+3,gitlab ci;kubernetes;redis,10,,275000.0
+3,gitlab ci;kubernetes;terraform,11,,261000.0
+3,gitlab ci;linux;nginx,10,,300000.0
+3,gitlab ci;linux;postgresql,14,,300000.0
+3,gitlab ci;linux;terraform,10,,269625.0
+3,golang;grafana;linux,10,,157500.0
+3,golang;linux;prometheus,10,,260000.0
+3,golang;linux;python,13,,220000.0
+3,grafana;haproxy;linux,11,,230000.0
+3,grafana;haproxy;nginx,12,,230000.0
+3,grafana;helm;kubernetes,27,,250000.0
+3,grafana;helm;linux,16,,230000.0
+3,grafana;helm;postgresql,10,,275000.0
+3,grafana;helm;prometheus,18,,212500.0
+3,grafana;jenkins;kafka,12,,250000.0
+3,grafana;jenkins;mysql,14,,195750.0
+3,grafana;jenkins;nginx,25,,230000.0
+3,grafana;jenkins;postgresql,23,,250000.0
+3,grafana;jenkins;prometheus,29,,250000.0
+3,grafana;jenkins;python,21,,230000.0
+3,grafana;jenkins;redis,10,,235000.0
+3,grafana;jenkins;terraform,17,,195750.0
+3,grafana;jenkins;zabbix,19,,230000.0
+3,grafana;kafka;kubernetes,27,,261000.0
+3,grafana;kafka;linux,26,,257500.0
+3,grafana;kafka;postgresql,19,,250000.0
+3,grafana;kafka;prometheus,21,,250000.0
+3,grafana;kafka;rabbitmq,10,,250000.0
+3,grafana;kafka;terraform,16,,250000.0
+3,grafana;kafka;zabbix,11,,300000.0
+3,grafana;kubernetes;mongodb,15,,225000.0
+3,grafana;kubernetes;mysql,27,,195750.0
+3,grafana;kubernetes;openshift,12,,350000.0
+3,grafana;kubernetes;php,13,,195750.0
+3,grafana;kubernetes;rabbitmq,22,,255500.0
+3,grafana;kubernetes;redis,27,,225000.0
+3,grafana;kubernetes;sql,15,,300000.0
+3,grafana;kubernetes;администрирование серверов linux,21,,200000.0
+3,grafana;kubernetes;мониторинг,12,,277250.0
+3,grafana;linux;php,18,,185375.0
+3,grafana;linux;powershell,10,,230000.0
+3,grafana;linux;rabbitmq,26,,210000.0
+3,grafana;linux;redis,26,,216250.0
+3,grafana;linux;sql,18,,216350.0
+3,grafana;linux;администрирование серверов linux,27,,200000.0
+3,grafana;linux;мониторинг,12,,277250.0
+3,grafana;mongodb;postgresql,14,,220000.0
+3,grafana;mysql;nginx,26,,195750.0
+3,grafana;mysql;php,14,,195750.0
+3,grafana;mysql;postgresql,24,,200000.0
+3,grafana;mysql;prometheus,28,,187875.0
+3,grafana;mysql;python,16,,195750.0
+3,grafana;mysql;rabbitmq,11,,200000.0
+3,grafana;mysql;redis,16,,200000.0
+3,grafana;mysql;terraform,19,,195750.0
+3,grafana;mysql;zabbix,19,,200000.0
+3,grafana;mysql;администрирование серверов linux,13,,200000.0
+3,grafana;nginx;php,10,,167500.0
+3,grafana;nginx;rabbitmq,15,,180000.0
+3,grafana;nginx;redis,16,,200000.0
+3,grafana;nginx;terraform,22,,195750.0
+3,grafana;nginx;ubuntu,10,,177000.0
+3,grafana;nginx;zabbix,27,,200000.0
+3,grafana;nginx;администрирование серверов linux,18,,200000.0
+3,grafana;php;prometheus,12,,185375.0
+3,grafana;php;python,12,,195750.0
+3,grafana;php;terraform,12,,185375.0
+3,grafana;postgresql;python,19,,239250.0
+3,grafana;postgresql;rabbitmq,22,,250000.0
+3,grafana;postgresql;redis,25,,215000.0
+3,grafana;postgresql;sql,11,,265000.0
+3,grafana;postgresql;администрирование серверов linux,15,,250000.0
+3,grafana;prometheus;rabbitmq,23,,250000.0
+3,grafana;prometheus;redis,22,,225000.0
+3,grafana;prometheus;sql,13,,265000.0
+3,grafana;prometheus;администрирование серверов linux,28,,205000.0
+3,grafana;prometheus;мониторинг,11,,304500.0
+3,grafana;python;sql,12,,178850.0
+3,grafana;python;terraform,20,,195750.0
+3,grafana;python;zabbix,29,,230000.0
+3,grafana;python;администрирование серверов linux,10,,184825.0
+3,grafana;rabbitmq;redis,22,,250000.0
+3,grafana;rabbitmq;terraform,14,,250000.0
+3,grafana;redis;terraform,12,,250000.0
+3,grafana;redis;zabbix,11,,200000.0
+3,grafana;sql;terraform,10,,300000.0
+3,grafana;terraform;zabbix,28,,300000.0
+3,grafana;terraform;администрирование серверов linux,10,,250000.0
+3,grafana;zabbix;администрирование серверов linux,10,,200000.0
+3,haproxy;jenkins;kubernetes,11,,230000.0
+3,haproxy;jenkins;linux,10,,230000.0
+3,haproxy;jenkins;nginx,11,,230000.0
+3,haproxy;jenkins;python,10,,230000.0
+3,haproxy;kubernetes;linux,12,,230000.0
+3,haproxy;kubernetes;nginx,13,,230000.0
+3,haproxy;kubernetes;python,12,,230000.0
+3,haproxy;linux;nginx,16,,230000.0
+3,haproxy;linux;python,14,,230000.0
+3,haproxy;nginx;python,14,,230000.0
+3,helm;kubernetes;linux,26,,250000.0
+3,helm;kubernetes;postgresql,15,,240000.0
+3,helm;kubernetes;prometheus,20,,217500.0
+3,helm;kubernetes;redis,11,,260000.0
+3,helm;kubernetes;terraform,15,,320000.0
+3,helm;linux;postgresql,10,,229625.0
+3,helm;linux;prometheus,15,,220000.0
+3,helm;linux;terraform,12,,285000.0
+3,jenkins;kafka;kubernetes,13,,250000.0
+3,jenkins;kafka;linux,13,,250000.0
+3,jenkins;kafka;postgresql,13,,250000.0
+3,jenkins;kafka;prometheus,13,,250000.0
+3,jenkins;kubernetes;mysql,11,,195750.0
+3,jenkins;kubernetes;nginx,29,,230000.0
+3,jenkins;kubernetes;postgresql,23,,250000.0
+3,jenkins;kubernetes;python,24,,230000.0
+3,jenkins;kubernetes;terraform,23,,210000.0
+3,jenkins;kubernetes;zabbix,21,,230000.0
+3,jenkins;linux;mysql,13,,195750.0
+3,jenkins;linux;postgresql,29,,225000.0
+3,jenkins;linux;prometheus,24,,235000.0
+3,jenkins;linux;rabbitmq,11,,225000.0
+3,jenkins;linux;sql,13,,150000.0
+3,jenkins;linux;terraform,18,,207875.0
+3,jenkins;linux;windows server,10,,230000.0
+3,jenkins;linux;zabbix,20,,225000.0
+3,jenkins;mysql;nginx,12,,187875.0
+3,jenkins;mysql;postgresql,10,,177500.0
+3,jenkins;mysql;prometheus,11,,180000.0
+3,jenkins;nginx;postgresql,20,,242500.0
+3,jenkins;nginx;prometheus,17,,195750.0
+3,jenkins;nginx;python,24,,230000.0
+3,jenkins;nginx;terraform,10,,187875.0
+3,jenkins;nginx;zabbix,18,,230000.0
+3,jenkins;postgresql;prometheus,21,,250000.0
+3,jenkins;postgresql;python,14,,229625.0
+3,jenkins;postgresql;rabbitmq,11,,225000.0
+3,jenkins;postgresql;terraform,12,,235000.0
+3,jenkins;postgresql;zabbix,12,,142500.0
+3,jenkins;prometheus;python,13,,195750.0
+3,jenkins;prometheus;terraform,18,,195750.0
+3,jenkins;python;windows server,10,,230000.0
+3,jenkins;python;zabbix,13,,230000.0
+3,kafka;kubernetes;linux,29,,250000.0
+3,kafka;kubernetes;nginx,10,,242500.0
+3,kafka;kubernetes;postgresql,24,,250000.0
+3,kafka;kubernetes;prometheus,18,,250000.0
+3,kafka;kubernetes;rabbitmq,10,,250000.0
+3,kafka;kubernetes;terraform,16,,284750.0
+3,kafka;kubernetes;zabbix,12,,300000.0
+3,kafka;linux;nginx,11,,155000.0
+3,kafka;linux;postgresql,28,,250000.0
+3,kafka;linux;prometheus,22,,250000.0
+3,kafka;linux;python,12,,242500.0
+3,kafka;linux;rabbitmq,15,,250000.0
+3,kafka;linux;terraform,13,,265000.0
+3,kafka;linux;zabbix,11,,304500.0
+3,kafka;nginx;postgresql,12,,177500.0
+3,kafka;postgresql;prometheus,18,,250000.0
+3,kafka;postgresql;rabbitmq,15,,250000.0
+3,kafka;postgresql;terraform,13,,250000.0
+3,kafka;prometheus;terraform,11,,250000.0
+3,kubernetes;linux;mongodb,13,,215000.0
+3,kubernetes;linux;openshift,12,,312250.0
+3,kubernetes;linux;php,16,,195750.0
+3,kubernetes;linux;rabbitmq,24,,250000.0
+3,kubernetes;linux;redis,27,,250000.0
+3,kubernetes;linux;sql,22,,257500.0
+3,kubernetes;linux;teamcity,11,,250000.0
+3,kubernetes;linux;английский язык,20,,230000.0
+3,kubernetes;linux;мониторинг,11,,304500.0
+3,kubernetes;linux;субд,15,,265000.0
+3,kubernetes;mongodb;nginx,12,,185000.0
+3,kubernetes;mongodb;postgresql,18,,220000.0
+3,kubernetes;mongodb;rabbitmq,10,,275000.0
+3,kubernetes;mysql;php,13,,195750.0
+3,kubernetes;mysql;postgresql,29,,190000.0
+3,kubernetes;mysql;prometheus,21,,195750.0
+3,kubernetes;mysql;python,16,,195750.0
+3,kubernetes;mysql;redis,12,,200000.0
+3,kubernetes;mysql;sql,10,,187900.0
+3,kubernetes;mysql;terraform,21,,195750.0
+3,kubernetes;mysql;zabbix,18,,200000.0
+3,kubernetes;mysql;администрирование серверов linux,12,,200000.0
+3,kubernetes;nginx;php,11,,150000.0
+3,kubernetes;nginx;redis,16,,230000.0
+3,kubernetes;nginx;sql,10,,200000.0
+3,kubernetes;nginx;terraform,26,,195750.0
+3,kubernetes;nginx;администрирование серверов linux,25,,200000.0
+3,kubernetes;php;prometheus,10,,195750.0
+3,kubernetes;php;terraform,10,,195750.0
+3,kubernetes;postgresql;rabbitmq,22,,250000.0
+3,kubernetes;postgresql;redis,27,,250000.0
+3,kubernetes;postgresql;sql,14,,225000.0
+3,kubernetes;postgresql;администрирование серверов linux,26,,212500.0
+3,kubernetes;postgresql;английский язык,12,,157750.0
+3,kubernetes;prometheus;rabbitmq,15,,250000.0
+3,kubernetes;prometheus;redis,22,,250000.0
+3,kubernetes;prometheus;sql,13,,265000.0
+3,kubernetes;prometheus;администрирование серверов linux,26,,250000.0
+3,kubernetes;prometheus;английский язык,11,,185000.0
+3,kubernetes;prometheus;мониторинг,11,,304500.0
+3,kubernetes;prometheus;субд,13,,275000.0
+3,kubernetes;python;sql,12,,179250.0
+3,kubernetes;python;terraform,25,,210000.0
+3,kubernetes;python;администрирование серверов linux,19,,185000.0
+3,kubernetes;python;английский язык,10,,127750.0
+3,kubernetes;python;субд,13,,265000.0
+3,kubernetes;rabbitmq;redis,20,,255000.0
+3,kubernetes;rabbitmq;terraform,12,,250000.0
+3,kubernetes;redis;terraform,14,,250000.0
+3,kubernetes;redis;zabbix,11,,220000.0
+3,kubernetes;sql;terraform,10,,300000.0
+3,kubernetes;teamcity;terraform,10,,250000.0
+3,kubernetes;terraform;администрирование серверов linux,13,,250000.0
+3,kubernetes;zabbix;администрирование серверов linux,22,,200000.0
+3,kubernetes;zabbix;субд,13,,265000.0
+3,kubernetes;администрирование серверов linux;английский язык,10,,197500.0
+3,linux;mongodb;nginx,12,,202500.0
+3,linux;mongodb;postgresql,14,,182500.0
+3,linux;mongodb;python,13,,195750.0
+3,linux;mysql;php,17,,195750.0
+3,linux;mysql;prometheus,25,,195750.0
+3,linux;mysql;python,23,,195750.0
+3,linux;mysql;rabbitmq,14,,200000.0
+3,linux;mysql;redis,19,,200000.0
+3,linux;mysql;sql,14,,180000.0
+3,linux;mysql;terraform,21,,195750.0
+3,linux;mysql;zabbix,18,,200000.0
+3,linux;mysql;администрирование серверов linux,20,,200000.0
+3,linux;nexus;postgresql,10,,300000.0
+3,linux;nginx;php,17,,150000.0
+3,linux;nginx;rabbitmq,26,,177500.0
+3,linux;nginx;redis,21,,215000.0
+3,linux;nginx;sql,19,,150000.0
+3,linux;nginx;terraform,29,,195750.0
+3,linux;php;postgresql,11,,160000.0
+3,linux;php;prometheus,12,,185375.0
+3,linux;php;python,15,,195750.0
+3,linux;php;terraform,12,,185375.0
+3,linux;php;zabbix,10,,200000.0
+3,linux;postgresql;rabbitmq,27,,220000.0
+3,linux;postgresql;redis,28,,217500.0
+3,linux;postgresql;sql,25,,160000.0
+3,linux;postgresql;vmware,10,,155000.0
+3,linux;postgresql;английский язык,11,,153000.0
+3,linux;postgresql;субд,13,,185000.0
+3,linux;powershell;python,12,,230000.0
+3,linux;powershell;windows server,11,,230000.0
+3,linux;prometheus;rabbitmq,21,,250000.0
+3,linux;prometheus;redis,21,,250000.0
+3,linux;prometheus;sql,13,,182700.0
+3,linux;prometheus;английский язык,12,,197500.0
+3,linux;prometheus;мониторинг,11,,304500.0
+3,linux;prometheus;субд,13,,275000.0
+3,linux;python;rabbitmq,14,,180000.0
+3,linux;python;redis,13,,200000.0
+3,linux;python;sql,23,,160000.0
+3,linux;python;terraform,25,,220000.0
+3,linux;python;windows server,11,,230000.0
+3,linux;python;английский язык,10,,155000.0
+3,linux;python;субд,19,,200000.0
+3,linux;rabbitmq;redis,23,,250000.0
+3,linux;rabbitmq;terraform,12,,250000.0
+3,linux;rabbitmq;администрирование серверов linux,13,,200000.0
+3,linux;redis;terraform,13,,250000.0
+3,linux;sql;zabbix,11,,200000.0
+3,linux;sql;администрирование серверов linux,12,,200000.0
+3,linux;terraform;zabbix,29,,300000.0
+3,linux;terraform;администрирование серверов linux,12,,262500.0
+3,linux;unix;администрирование серверов linux,10,,210000.0
+3,linux;zabbix;администрирование серверов linux,25,,185000.0
+3,linux;zabbix;субд,13,,265000.0
+3,linux;администрирование серверов linux;английский язык,12,,210000.0
+3,mongodb;mysql;nginx,12,,202500.0
+3,mongodb;mysql;postgresql,12,,202500.0
+3,mongodb;nginx;postgresql,13,,190000.0
+3,mongodb;postgresql;python,10,,185375.0
+3,mysql;nginx;php,13,,175000.0
+3,mysql;nginx;prometheus,23,,195750.0
+3,mysql;nginx;python,18,,176675.0
+3,mysql;nginx;rabbitmq,14,,200000.0
+3,mysql;nginx;redis,13,,200000.0
+3,mysql;nginx;sql,10,,155000.0
+3,mysql;nginx;terraform,21,,195750.0
+3,mysql;nginx;zabbix,16,,190000.0
+3,mysql;nginx;администрирование серверов linux,18,,200000.0
+3,mysql;php;postgresql,11,,175000.0
+3,mysql;php;prometheus,11,,195750.0
+3,mysql;php;python,12,,195750.0
+3,mysql;php;terraform,11,,195750.0
+3,mysql;postgresql;prometheus,13,,150000.0
+3,mysql;postgresql;python,16,,175400.0
+3,mysql;postgresql;rabbitmq,13,,200000.0
+3,mysql;postgresql;redis,15,,200000.0
+3,mysql;postgresql;sql,11,,175800.0
+3,mysql;postgresql;terraform,15,,150000.0
+3,mysql;postgresql;zabbix,19,,200000.0
+3,mysql;postgresql;администрирование серверов linux,14,,200000.0
+3,mysql;prometheus;python,12,,162500.0
+3,mysql;prometheus;redis,10,,200000.0
+3,mysql;prometheus;terraform,17,,195750.0
+3,mysql;prometheus;zabbix,14,,177500.0
+3,mysql;prometheus;администрирование серверов linux,10,,190000.0
+3,mysql;python;sql,10,,140900.0
+3,mysql;python;zabbix,10,,162500.0
+3,mysql;rabbitmq;redis,13,,200000.0
+3,mysql;redis;администрирование серверов linux,10,,200000.0
+3,mysql;zabbix;администрирование серверов linux,12,,200000.0
+3,nginx;php;prometheus,10,,167500.0
+3,nginx;php;terraform,11,,175000.0
+3,nginx;postgresql;rabbitmq,18,,180000.0
+3,nginx;postgresql;redis,18,,200000.0
+3,nginx;postgresql;sql,18,,160000.0
+3,nginx;postgresql;terraform,16,,167500.0
+3,nginx;postgresql;zabbix,25,,160000.0
+3,nginx;postgresql;администрирование серверов linux,24,,190000.0
+3,nginx;prometheus;python,23,,265000.0
+3,nginx;prometheus;rabbitmq,13,,200000.0
+3,nginx;prometheus;redis,16,,200000.0
+3,nginx;prometheus;terraform,21,,195750.0
+3,nginx;prometheus;zabbix,17,,195000.0
+3,nginx;prometheus;администрирование серверов linux,20,,200000.0
+3,nginx;python;rabbitmq,13,,180000.0
+3,nginx;python;sql,11,,200000.0
+3,nginx;python;terraform,13,,195750.0
+3,nginx;python;zabbix,20,,230000.0
+3,nginx;python;администрирование серверов linux,12,,225000.0
+3,nginx;rabbitmq;redis,14,,200000.0
+3,nginx;terraform;zabbix,10,,177500.0
+3,nginx;zabbix;администрирование серверов linux,18,,200000.0
+3,php;prometheus;terraform,12,,185375.0
+3,postgresql;prometheus;python,19,,220000.0
+3,postgresql;prometheus;rabbitmq,17,,250000.0
+3,postgresql;prometheus;redis,18,,250000.0
+3,postgresql;prometheus;terraform,29,,250000.0
+3,postgresql;prometheus;zabbix,23,,160000.0
+3,postgresql;prometheus;администрирование серверов linux,19,,250000.0
+3,postgresql;python;redis,10,,200000.0
+3,postgresql;python;sql,14,,192300.0
+3,postgresql;python;terraform,10,,210000.0
+3,postgresql;python;zabbix,18,,192500.0
+3,postgresql;python;администрирование серверов linux,21,,185000.0
+3,postgresql;python;английский язык,10,,127750.0
+3,postgresql;python;субд,11,,125000.0
+3,postgresql;rabbitmq;redis,21,,250000.0
+3,postgresql;rabbitmq;terraform,11,,250000.0
+3,postgresql;redis;terraform,12,,250000.0
+3,postgresql;terraform;zabbix,11,,180000.0
+3,postgresql;zabbix;администрирование серверов linux,17,,175000.0
+3,powershell;python;windows server,10,,230000.0
+3,prometheus;python;terraform,24,,220000.0
+3,prometheus;python;zabbix,26,,270000.0
+3,prometheus;python;администрирование серверов linux,15,,169650.0
+3,prometheus;python;субд,12,,270000.0
+3,prometheus;rabbitmq;redis,16,,250000.0
+3,prometheus;rabbitmq;terraform,14,,250000.0
+3,prometheus;redis;terraform,13,,250000.0
+3,prometheus;terraform;zabbix,25,,300000.0
+3,prometheus;terraform;администрирование серверов linux,11,,250000.0
+3,prometheus;zabbix;администрирование серверов linux,12,,152500.0
+3,prometheus;zabbix;субд,12,,270000.0
+3,prometheus;администрирование серверов linux;английский язык,11,,210000.0
+3,python;terraform;zabbix,12,,270000.0
+3,python;zabbix;администрирование серверов linux,12,,167500.0
+3,python;zabbix;субд,13,,265000.0
+3,rabbitmq;redis;terraform,10,,250000.0

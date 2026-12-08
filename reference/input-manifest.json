@@ -1,0 +1,50 @@
+[
+  {
+    "destination": "data/it_vacancies_2024.csv",
+    "bytes": 847619384,
+    "sha256": "fb6a23f662c0b458e7d45d723862df5406cc25366164f4bb8246aad1cd4e83ef",
+    "source": "Исходный набор ИТ-вакансий 2024"
+  },
+  {
+    "destination": "reference/hw3/source/common.py",
+    "bytes": 20485,
+    "sha256": "bb27bdef4d00340d23d02695b8564638d5e494087a634580f6d7bcdbbfb7034a",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_v2/skills_1.csv",
+    "bytes": 29671,
+    "sha256": "21cd3f212d9a0f5fc670b7c3e245f69ebddc53b76eef0ff9dd4919eaff9bbf16",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_v2/skills_2.csv",
+    "bytes": 625816,
+    "sha256": "51ca84a101669e4384fecc072e4702d208e371873b4fd97063ac343b53fe5a82",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_v2/skills_3.csv",
+    "bytes": 5648732,
+    "sha256": "072f5ee88cd65cee8126578bef39a8a6e5f0a2658ce44aec82d3715e23ae7652",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_salary/final_table.csv",
+    "bytes": 3542,
+    "sha256": "a7c74fad8cbc6016bdb8ca89eda5b88877ec19cb58a6e709a94b1b043d36173a",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_salary/single_skills.csv",
+    "bytes": 26727,
+    "sha256": "9d6205ac9ebe9ceecf5847b937de7c9d3cf0e293e995f1ce2267771927aef13b",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  },
+  {
+    "destination": "reference/hw3/results_salary/summary.json",
+    "bytes": 742,
+    "sha256": "42117b577a19876e0704aff113789d584a2bae1ded3e1b9fdec28d4ccf7dcd4c",
+    "source": "Сохранённые исходники и результаты ДЗ3"
+  }
+]

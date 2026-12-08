@@ -1,0 +1,41 @@
+ Container de-iceberg-pyspark-lakehouse-run-aea40b4523ba Creating 
+ Container de-iceberg-pyspark-lakehouse-run-aea40b4523ba Created 
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/08 11:57:16 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+test_exact_median_combinations_and_thresholds (test_pipeline.PipelineTest.test_exact_median_combinations_and_thresholds) ... 
+[Stage 0:>                                                          (0 + 2) / 6]
+
+[Stage 0:===================>                                       (2 + 2) / 6]
+
+[Stage 0:=======================================>                   (4 + 2) / 6]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 53674), raddr=('127.0.0.1', 40009)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 43738), raddr=('127.0.0.1', 43139)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_iceberg_month_partition_and_historical_read (test_pipeline.PipelineTest.test_iceberg_month_partition_and_historical_read) ... 
+[Stage 7:>                                                          (0 + 2) / 2]
+
+                                                                                
+ok
+test_quality_and_salary (test_pipeline.PipelineTest.test_quality_and_salary) ... 
+[Stage 12:>                                                         (0 + 2) / 2]
+
+                                                                                
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 42498), raddr=('127.0.0.1', 45643)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+26/12/08 11:57:33 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+/usr/local/lib/python3.11/socket.py:789: ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=6, laddr=('127.0.0.1', 52472), raddr=('127.0.0.1', 36651)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+----------------------------------------------------------------------
+Ran 3 tests in 19.494s
+
+OK

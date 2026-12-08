@@ -1,0 +1,35 @@
+name: de-iceberg-pyspark
+services:
+  lakehouse:
+    build: .
+    image: de-iceberg-pyspark:local
+    init: true
+    mem_limit: 4g
+    cpus: 4
+    volumes:
+      - .:/workspace
+    environment:
+      S3_ENDPOINT: http://rustfs:9000
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:-lakehouse-local}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:-lakehouse-local-secret}
+      S3_BUCKET: iceberg-homework
+  rustfs:
+    image: rustfs/rustfs:1.0.0
+    profiles: [s3]
+    environment:
+      RUSTFS_ACCESS_KEY: ${S3_ACCESS_KEY:-lakehouse-local}
+      RUSTFS_SECRET_KEY: ${S3_SECRET_KEY:-lakehouse-local-secret}
+      RUSTFS_VOLUMES: /data/vol{1...4}
+      RUSTFS_UNSAFE_BYPASS_DISK_CHECK: "true"
+    ports:
+      - "127.0.0.1:9020:9000"
+      - "127.0.0.1:9021:9001"
+    volumes:
+      - iceberg-rustfs:/data
+    healthcheck:
+      test: [CMD, curl, -f, http://localhost:9000/health]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+volumes:
+  iceberg-rustfs:

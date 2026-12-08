@@ -1,0 +1,20 @@
+{
+  "run_id": "run-20261208-01",
+  "backend": "local",
+  "as_of": "2026-12-08",
+  "finished_utc": "2026-12-08T09:16:23.059753+00:00",
+  "elapsed_seconds": 492.592779976,
+  "input_sha256": "fb6a23f662c0b458e7d45d723862df5406cc25366164f4bb8246aad1cd4e83ef",
+  "status": "passed",
+  "comparison": {
+    "gold_rows": 165879,
+    "oracle_mismatches": 0,
+    "hw3_frequency_mismatches": 0,
+    "hw3_salary_mismatches": 0,
+    "hw3_salary_checked": 685,
+    "new_medians": 2016,
+    "unchanged_medians": 754,
+    "still_suppressed": 163109,
+    "version_invariant_failures": 0
+  }
+}

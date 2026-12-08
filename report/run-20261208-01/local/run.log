@@ -1,0 +1,5 @@
+STAGE bronze
+STAGE silver
+STAGE gold
+STAGE comparisons
+{"gold_rows": 165879, "oracle_mismatches": 0, "hw3_frequency_mismatches": 0, "hw3_salary_mismatches": 0, "hw3_salary_checked": 685, "new_medians": 2016, "unchanged_medians": 754, "still_suppressed": 163109, "version_invariant_failures": 0}

@@ -1,0 +1,16 @@
+{
+  "segment_rows": 5158,
+  "missing_identity": 0,
+  "bad_published_at": 0,
+  "bad_salary_number": 0,
+  "reversed_salary": 0,
+  "salary_out_of_range": 0,
+  "unknown_currency": 1,
+  "unknown_gross": 0,
+  "bad_skills": 0,
+  "rows_with_skills": 3534,
+  "hw3_salary_rows": 1110,
+  "valid_salary_rows": 1110,
+  "quarantined": 0,
+  "silver_rows": 5158
+}
